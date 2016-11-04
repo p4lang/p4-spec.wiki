@@ -2,4 +2,4 @@
 
 Current versions of the spec:
 - [PDF](P4-16-draft-spec.pdf)
-- [HTML](P4-16-draft-spec.html)
+- [HTML](https://github.com/p4lang/p4-spec/wiki/P4-16-draft-spec.html)
