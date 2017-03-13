@@ -6,11 +6,11 @@ This document identifies the processes for making changes to the P4 language spe
 
 * Only members of the P4.org community may propose changes to the P4 language specification, and all contributed changes will be governed by the Apache-style license specified in the P4.org membership agreement.
 
-* We will use (semantic versioning)[http://semver.org/] to track changes to the P4 language specification: major version numbers track API-incompatible changes; minor version numbers track backward-compatible changes; and patch versions make backward-compatible bug fixes. Generally speaking, the P4 language design working group co-chairs will typically batch together multiple changes into a single release, as appropriate.
+* We will use [semantic versioning](http://semver.org/) to track changes to the P4 language specification: major version numbers track API-incompatible changes; minor version numbers track backward-compatible changes; and patch versions make backward-compatible bug fixes. Generally speaking, the P4 language design working group co-chairs will typically batch together multiple changes into a single release, as appropriate.
 
 # Detailed Processes
 
-We now identify detailed processes for three classes of changes. The text below refers to (key committers)[https://github.com/orgs/p4lang/teams/p4lang-key-committers], a GitHub team that is authorized to modify the specification according to these processes.
+We now identify detailed processes for three classes of changes. The text below refers to [key committers](https://github.com/orgs/p4lang/teams/p4lang-key-committers), a GitHub team that is authorized to modify the specification according to these processes.
 
 1. **Non-Technical Changes:** Changes that do not affect the definition of the language can be incorporated via a simple, lightweight review process: the author creates a pull request against the specification that a key committer must review and approve. The P4 Language Design Working Group does not need to be explicitly notified. Such changes include improvements to the wording of the specification document, the addition of examples or figures, typo fixes, and so on.
 
