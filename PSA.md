@@ -1,3 +1,3 @@
 # Meeting minutes
 
-[Jun 26, 2016](PSA meeting minutes)
+- [Jun 26, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-meeting-minutes:-Jun-26,-2017)
