@@ -7,24 +7,25 @@ Notes courtesy of Andy Fingerhut.
 
 ## Agenda
 ### Issues with proposals: need approval
-- Counting https://github.com/p4lang/p4-spec/issues/308, https://github.com/p4lang/p4-spec/issues/312
-- Reject semantics (https://github.com/p4lang/p4-spec/issues/339)
-- Write-only methods https://github.com/p4lang/p4-spec/issues/316
-- Index out of bounds for counters, meters, and registers https://github.com/p4lang/p4-spec/issues/323
-- Unspecified forwarding op behavior https://github.com/p4lang/p4-spec/issues/317
-- Packet arrival time (https://github.com/p4lang/p4-spec/issues/336)
+-  Parser value sets [#339](https://github.com/p4lang/p4-spec/issues/337)
+- Counting [#308](https://github.com/p4lang/p4-spec/issues/308), [#312](https://github.com/p4lang/p4-spec/issues/312)
+- Reject semantics [#339](https://github.com/p4lang/p4-spec/issues/339)
+- Write-only methods [#316](https://github.com/p4lang/p4-spec/issues/316)
+- Index out of bounds for counters, meters, and registers [#323](https://github.com/p4lang/p4-spec/issues/323)
+- Unspecified forwarding op behavior [#317](https://github.com/p4lang/p4-spec/issues/317)
+- Packet arrival time [#336](https://github.com/p4lang/p4-spec/issues/336)
     - and more generally handling of timestamps
-- Multiple classes of service exposed in PRE (https://github.com/p4lang/p4-spec/issues/334)
-- Queue lengths (https://github.com/p4lang/p4-spec/issues/335)
+- Multiple classes of service exposed in PRE [#334](https://github.com/p4lang/p4-spec/issues/334)
+- Queue lengths [#335](https://github.com/p4lang/p4-spec/issues/335)
     - and more generally exposing internal structures
-- Meter and register initial state https://github.com/p4lang/p4-spec/issues/324
+- Meter and register initial state [#324](https://github.com/p4lang/p4-spec/issues/324)
     - Meters: GREEN or RED?
     - Registers: 0
     - target specific
 
 ### Issues that need a proposal:
-- cpu port semantics https://github.com/p4lang/p4-spec/issues/321
-- clone and resubmit semantics https://github.com/p4lang/p4-spec/issues/320
+- cpu port semantics [#321](https://github.com/p4lang/p4-spec/issues/321)
+- clone and resubmit semantics [#320](https://github.com/p4lang/p4-spec/issues/320)
 
 ## Discussion
 
@@ -64,8 +65,8 @@ Q: Even if we program the control plane with a table abstraction, do we want to
 push the table abstraction into the data plane?
 
 ### \#308 - Count operations https://github.com/p4lang/p4-spec/issues/308
- - Proposal:
-    - regular counters: bytes, platform_bytes (platform specific)
+
+Proposal:
 
 Restrict direct counters to be packet counts only, i.e. every update
 always adds 1.  Byte counters would not be supported.
