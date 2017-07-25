@@ -2,7 +2,7 @@
 Notes courtesy of Andy Fingerhut.
 
 ## Attendees:
-- On Stanford campus: Calin Cascaval (Barefoot), Nate Foster (Cornell/Barefoot), Andy Fingerhut (Cisco), Tom om Rodeheffer (Google), Antonin Bas (Barefoot), Han Wang (Barefoot), Vladimir Gurevich (Barefoot)
+- On Stanford campus: Calin Cascaval (Barefoot), Nate Foster (Cornell/Barefoot), Andy Fingerhut (Cisco), Tom Rodeheffer (Google), Antonin Bas (Barefoot), Han Wang (Barefoot), Vladimir Gurevich (Barefoot)
 - Remote: Andy Keep (Cisco), Tom Tofigh (AT&T), Heidi Ou (Alibaba), James Coole (Cisco), Bapi Vinnkota (Netronome), Samar Abdi (Google)
 
 ## Agenda
