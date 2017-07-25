@@ -37,19 +37,20 @@ Notes courtesy of Andy Fingerhut.
         - No implementation is PSA compliant unless they have a counter that can be used for a default action.
         - default-default -- no counter
         - installed default -- should have a counter
--Vote:
+- Vote:
   - Explicit: Antonin, Vladimir, Samar,
   - Implicit: AndyK, James
 
 - TomR: how does the controller pulls out the values of the count?
 - Nate: where is the direct mapped state handled? What is the status of direct meters and counters when entries get added and removed. (new issue to be opened)
 
-- **AI**: AndyF to revise the PR following the agreement:
+**AI**: AndyF to revise the PR following the agreement:
   - packets, bytes, and packets_and_bytes counters, as in P4_14
   - explicit call to count in methods for direct counters
   - counter resources available for control plane installed actions
   - no counter resources for default-default actions
-- **AI**: open issue on direct mapped state when entries are added and deleted.  Issue opened: https://github.com/p4lang/p4-spec/issues/359
+
+**AI**: open issue on direct mapped state when entries are added and deleted.  Issue opened: https://github.com/p4lang/p4-spec/issues/359
 
 ### Reject Semantics https://github.com/p4lang/p4-spec/issues/339
 - there will be standard metadata that captures the reason and can be passed to the follow through blocks
@@ -58,8 +59,9 @@ Notes courtesy of Andy Fingerhut.
 - packet always goes to ingress with the status assigned
 - a reject is a global reject from anywhere in the hierarchy
 
-- **AI**: open issue on verifyChecksum semantics
-- **AI**: PR for the spec (Vladimir)
+**AI**: open issue on verifyChecksum semantics
+
+**AI**: PR for the spec (Vladimir)
 
 ### Write-only methods https://github.com/p4lang/p4-spec/issues/316
 - Option 1: Writing metadata
@@ -78,8 +80,9 @@ Notes courtesy of Andy Fingerhut.
     - Metadata: Vlad, TomR, Bapi, TomT
     - Methods: _
 
-- **AI**: proposal for option with metadata and the ordering semantics (AndyF)
-- **AI**: proposal for clone/resubmit/recirculate (Han)
+**AI**: proposal for option with metadata and the ordering semantics (AndyF)
+
+**AI**: proposal for clone/resubmit/recirculate (Han)
 
 ### Index out of bounds for counters, meters, and registers (https://github.com/p4lang/p4-spec/issues/323)
 - AndyF: defined as a safe no-op, not undefined behavior
@@ -91,8 +94,9 @@ Notes courtesy of Andy Fingerhut.
 - Bapi: wants to know whether some error has happened
 - Nate: the language already has these types of undefined values. Addressing all errors will require other instances to flag such errors (e.g., valid headers).
 
-- **AI**: PR for the spec (Calin)
-- **AI**: Future discussion in the lang group on what to do about error checking (Nate)
+**AI**: PR for the spec (Calin)
+
+**AI**: Future discussion in the lang group on what to do about error checking (Nate)
 
 ### Unspecified forwarding op behavior (https://github.com/p4lang/p4-spec/issues/317)
 - AndyF: if the ingress doesn't set any metadata, what should happen to the packet. Proposal: packet is dropped.
@@ -100,7 +104,7 @@ Notes courtesy of Andy Fingerhut.
 - Explicitly different from P4_14, which forwards to port 0.
 - Counters still get updated. This is for PRE behavior.
 
-- **AI**: PR for the spec (AndyF)
+**AI**: PR for the spec (AndyF)
 
 ### Packet arrival time (https://github.com/p4lang/p4-spec/issues/336)
 - Timestamps: keep track of telemetry, netflow, sflow
@@ -124,8 +128,9 @@ Notes courtesy of Andy Fingerhut.
 - Vladimir: strongly recommend that parser time is as close to arrival time
 - Vladimir: Can two consecutive packets guarantee that they have different timestamps? Depends on the resolution.
 
-- **AI**: PR proposal (Andy).
-- **AI**: open issue for Geolocation if needed (TomT)
+**AI**: PR proposal (Andy).
+
+**AI**: open issue for Geolocation if needed (TomT)
 
 ## Reminders
 
