@@ -59,7 +59,7 @@ Notes courtesy of Andy Fingerhut.
 - packet always goes to ingress with the status assigned
 - a reject is a global reject from anywhere in the hierarchy
 
-**AI**: open issue on verifyChecksum semantics
+**AI**: open issue on verifyChecksum semantics. Opened: https://github.com/p4lang/p4-spec/issues/360
 
 **AI**: PR for the spec (Vladimir)
 
