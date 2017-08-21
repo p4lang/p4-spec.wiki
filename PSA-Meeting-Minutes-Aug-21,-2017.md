@@ -83,8 +83,9 @@
   Andy: Will a 32-bit port number be enough? what if PortId_t is
   always treated as 32-bit port id type.
 
-  Action Item: Samar to think more and make a proposal about PortId_t.
-  Action Item: Samar to work on action profile.
+  AI: Samar to think more and make a proposal about PortId_t.
+  
+  AI: Samar to work on action profile.
 
 ### restrictions on use of checksum extern
 
@@ -97,6 +98,7 @@
 
 ### selective dropping of cloned packet in PRE
   Proposal is merged in https://github.com/p4lang/p4-spec/issues/372
+  
   AI: None  
 
 ### counter, meter initialization?
