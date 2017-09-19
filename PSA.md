@@ -6,3 +6,4 @@
 - [Aug 7, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-meeting-minutes:-Aug-7,-2017)
 - [Aug 21, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Aug-21,-2017)
 - [Sep 7, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Sep-7,-2017)
+- [Sep 18, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Sep-18,-2017)
