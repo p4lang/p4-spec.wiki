@@ -182,8 +182,6 @@ because in the language spec it is sometimes unclear whether some
 annotations are ignorable by an implementation, vs. others that an
 implementation must handle.
 
-cdodd - A comment I missed recording.
-
 cdodd - If you want to use serializable for multiple scenarios,
 e.g. emit and table keys, are you sure that the same set of things
 should be serializable in all of those use cases, or should they be
