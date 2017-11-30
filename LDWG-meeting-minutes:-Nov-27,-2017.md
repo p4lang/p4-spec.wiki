@@ -4,25 +4,25 @@ James Coole (Cisco), Nate Foster (Cornell), Calin Cascaval (Barefoot),
 Matt Massey (Cisco), Joe Tardo (Broadcom)
 
 
-#Agenda:
+# Agenda:
 
 * [5 minutes] status and roadmap
-- discussion lead: @gbrebner
+  - discussion lead: @gbrebner
 
 * [25 minutes] clarify operations on invalid headers 
-- discussion lead: @jafingerhut
-- GitHub issues: #273 and #285
-- Pull Request: https://github.com/p4lang/p4-spec/pull/450
+  - discussion lead: @jafingerhut
+  - GitHub issues: #273 and #285
+  - Pull Request: https://github.com/p4lang/p4-spec/pull/450
 
 * [25 minutes] clarify semantics of header stacks
-- discussion lead: @jnfoster
-- GitHub issues: #284
-- Pull Request: https://github.com/p4lang/p4-spec/pull/501
+  - discussion lead: @jnfoster
+  - GitHub issues: #284
+  - Pull Request: https://github.com/p4lang/p4-spec/pull/501
 
 * [25 minutes] proposal for serializable types
-- discussion lead: @akeep
-- GitHub issues: #342
-- Discussion document: https://github.com/akeep/p4-proposals/blob/master/serializable.pdf
+  - discussion lead: @akeep
+  - GitHub issues: #342
+  - Discussion document: https://github.com/akeep/p4-proposals/blob/master/serializable.pdf
 
 * [10 minutes] open
 
