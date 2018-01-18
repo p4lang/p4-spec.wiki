@@ -13,5 +13,6 @@
 - [Nov 15, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Nov-15,-2017)
 - [Dec 6, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Dec-6,-2017)
 - [Dec 20, 2017](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Dec-20,-2017)
+- [Jan 17, 2018](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Jan-17,-2018)
 
 
