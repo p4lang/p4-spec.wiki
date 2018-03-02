@@ -1,4 +1,5 @@
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
 - [Nov 27, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Nov-27,-2017)
-- [Jan 22, 2018](https://github.com/p4lang/p4-spec/wiki/LDWG-Meeting-minutes:-January-22,-2017)
+- [Jan 22, 2018](https://github.com/p4lang/p4-spec/wiki/LDWG-Meeting-minutes:-January-22,-2018)
+- [Feb 12, 2018](https://github.com/p4lang/p4-spec/wiki/LDWG-Meeting-minutes:-February-12,-2018)
