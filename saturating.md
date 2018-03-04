@@ -32,7 +32,8 @@ subtraction, and multiplication, as well as equality, inequality, and comparison
 not support saturating division. Bitwise operations are not supported.
 
 Explicit casting is allowed between saturating and modular integers, with appropriate sign
-extension, clamping, or truncation.
+extension, clamping, or truncation. We allow constant literals to be automatically converted by the compiler.
+Alternatively, we may introduce notation, such as `1ss` and `1sw`, to denote saturating constant literals.
 
 
 ### Fixed-width unsigned saturating integers
