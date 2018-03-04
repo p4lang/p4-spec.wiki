@@ -37,8 +37,8 @@ extension, clamping, or truncation.
 
 ### Fixed-width unsigned saturating integers
 
-A saturating unsigned integer is declared using `saturating_bit<W>`. It has a bit-width of W, and
-thus will have a minimum value of 0 and a maximum value of 2^W^-1. `W` must be a compile-time known
+A saturating unsigned integer is declared using `saturating_bit<W>`. It has a bit-width of `W`, and
+thus will have a minimum value of `0` and a maximum value of `2^W-1`. `W` must be a compile-time known
 value.
 
 ### Operations on fixed-width unsigned saturating integers
@@ -59,7 +59,7 @@ saturating_bit<W> a, b;
 int tmp = a + b;
 if (tmp < a.min)      // a.min = 0
     a.min
-else if (tmp > a.max) // a.max = 2^W-1
+else if (tmp > a.max) // a.max = 2^W - 1
     a.max
 else
     tmp
@@ -71,11 +71,16 @@ else
 - Comparison for equality and inequality, denoted `==` and `!=` respectively. These operations
   produce a Boolean result.
 - Numeric comparisons, denoted by `<,<=,>,` and `>=`. These operations produce a Boolean result.
+- Casting between saturating and non-saturating unsigned integers:
+  - Widening between saturating or saturating and non-saturating: extend the width of the type. The result has the same value as before, with the new wider type (saturating or non-saturating).
+  - Narrowing
+    - from saturating -> non-saturating: truncate the result to the width of the desired type. If the value was larger that the width of the resulting type maximum, the result is truncated.
+    - from saturating/non-saturating -> saturating: truncate and clamp the result to the width of the desired type. If the value was larger, the result will be clamped to the maximum.
 
 ### Fixed-width signed saturating integers
 
-A saturating integer is declared using `saturating_int<W>`. It has a bit-width of W, and thus will
-have a minimum value of -2^W-1^ and a maximum value of 2^W-1^-1. The most significant bit
+A saturating integer is declared using `saturating_int<W>`. It has a bit-width of `W`, and thus will
+have a minimum value of `-2^(W-1)` and a maximum value of `2^(W-1)-1`. The most significant bit
 (bit `W-1`) is the sign bit. `W` must be a compile-time known value.
 
 ### Operations on fixed-width signed saturating integers
@@ -96,9 +101,9 @@ The `saturating_int<W>` datatype supports the following operations:
 ```
 saturating_int<W> a, b;
 int tmp = a + b;
-if (tmp < a.min)       // a.min = -2^W-1^
+if (tmp < a.min)       // a.min = -2^(W-1)
     a.min
-else if (tmp > a.max)  // a.max = 2^W-1^ - 1
+else if (tmp > a.max)  // a.max = 2^(W-1) - 1
     a.max
 else
     tmp
@@ -110,6 +115,11 @@ else
 - Comparison for equality and inequality, denoted `==` and `!=` respectively. These operations
   produce a Boolean result.
 - Numeric comparisons, denoted by `<,<=,>,` and `>=`. These operations produce a Boolean result.
+- Casting between saturating and non-saturating signed integers:
+  - Widening between saturating or saturating and non-saturating signed: sign extend and extend the width of the type. The result has the same value as before, with the new wider type (saturating or non-saturating).
+  - Narrowing
+    - from saturating -> non-saturating: truncate the result to the width of the desired type, while preserving the sign. If the value was larger/smaller, the result will be truncated to the maximum/minimum value on the narrower width with the appropriate sign. Essentially, the same operation as a W-1 unsigned with the preserved sign.
+    - from saturating/non-saturating -> saturating: truncate and clamp the result to the width of the desired type, while preserving the sign. If the value was larger/smaller, the result will be clamped to the maximum/minimum on the narrower width with the appropriate sign. Essentially, the same operation as a W-1 unsigned with the preserved sign.
 
 ## Example
 ```
