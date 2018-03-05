@@ -21,6 +21,15 @@ The main use case is **saturating counters**: many operations in packet processi
 events: packets, packet bytes, etc. It is much more intuitive to have a counter provide a max
 value, rather than overflow/underflow and wrap-around.
 
+### Targets supporting saturating arithmetic 
+
+TODO: provide links to specs
+
+- Barefoot's Tofino
+- Intel MMX
+- ARM
+- DSPs
+
 ## Status quo
 
 There is currently no support for saturating arithmetic in P4_16.
