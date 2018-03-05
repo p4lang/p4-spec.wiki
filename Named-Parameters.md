@@ -110,27 +110,19 @@ parser IngressParserImpl(
 
 ### Externs
 
-The `psa_recirculate` extern in PSA is declared as:
+The `Register` extern in PSA is declared as:
 ```
-extern bool psa_recirculate(in psa_egress_output_metadata_t istd,
-                            in psa_egress_deparser_input_metadata_t edstd);
+extern Register<T, S> {
+  Register(bit<32> size);
+  Register(bit<32> size, T initial_value);
+}
 ```
-
-If we want to recirculate a packet only egress deparser input, we still have to call the method with:
-
-```
-psa_recirculate(empty_meta, my_edstd);
-```
-
-With named parameters, the definition and the call become:
+With named parameters, the definition can become:
 
 ```
-extern bool psa_recirculate(in psa_egress_output_metadata_t istd = _,
-                            in psa_egress_deparser_input_metadata_t edstd = _);
-
-// call: no need to pass extra empty_metadata
-psa_recirculate(edstd = my_edstd);
-
+extern Register<T, S> {
+  Register(bit<32> size, T initial_value = 0);
+}
 ```
 
 
