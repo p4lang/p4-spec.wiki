@@ -69,6 +69,7 @@ else
 - Subtraction, denoted by `-`.
 - Multiplication, denoted by `*`. Result has the same width as the operands. P4 architectures may
   impose additional restrictions---e.g., they may only allow multiplication by a power of two.
+  Multiplication semantics is equivalent to repeated addition.
 - Comparison for equality and inequality, denoted `==` and `!=` respectively. These operations
   produce a Boolean result.
 - Numeric comparisons, denoted by `<,<=,>,` and `>=`. These operations produce a Boolean result.
@@ -113,6 +114,7 @@ else
 - Subtraction, denoted by `-`.
 - Multiplication, denoted by `*`. Result has the same width as the operands. P4 architectures may
   impose additional restrictions---e.g., they may only allow multiplication by a power of two.
+  Multiplication semantics is equivalent to repeated addition.
 - Comparison for equality and inequality, denoted `==` and `!=` respectively. These operations
   produce a Boolean result.
 - Numeric comparisons, denoted by `<,<=,>,` and `>=`. These operations produce a Boolean result.
@@ -152,3 +154,157 @@ control ingress(...) {
     ...
 }
 ```
+
+## Reference implementation
+
+Definitions of saturating arithmetic operations in terms of the non-saturating arithmetic
+operations already part of P4_16.
+
+Note: These reference implementations are provided as a further example to further the
+understanding of the semantics of these operations. It is our expectation that programs that use
+saturating arithmetic are accepted by compiler backends for targets that support hardware
+implementations. Targets that do not have a hardware implementation, may simply reject the program.
+
+Note: Casts between types `bit<W>` and `saturating_bit<W>` make no change to the sequence of W bits
+used to represent the value. Similarly for casts between types `int<W>` and `saturating_int<W>`.
+
+```
+// bit_W_max is the maximum unsigned integer value that can be
+// represented in W bits.  It consists of W bits, all 1s.
+
+constant bit<W> bit_W_min = ((bit<W>) 0);
+constant bit<W> bit_W_max = ~((bit<W>) 0);
+
+// Each W-bit unsigned operand represents an integer in the range [0,
+// 2^W-1].
+
+// The result of adding 2 such operands is thus in range [0,
+// 2^(W+1)-2], if done using arithmetic with values of at least W+1
+// bits.
+
+control saturating_bit_add(
+    in saturating_bit<W> a,
+    in saturating_bit<W> b,
+    out saturating_bit<W> result)
+{
+    bit<W> tmpa = (bit<W>) a;
+    bit<W> tmpb = (bit<W>) a;
+    bit<W> tmpresult = tmpa + tmpb;   // modular arithmetic on type bit<W>
+    if (tmpresult < tmpa) {
+        // This can only be true if the addition (tmpa + tmpb) wrapped
+        // around from the max value reprentable using bit<W>.
+        result = (saturating_bit<W>) bit_W_max;
+    } else {
+        result = (saturating_bit<W>) tmpresult;
+    }
+}
+
+control saturating_bit_subtract(
+    in saturating_bit<W> a,
+    in saturating_bit<W> b,
+    out saturating_bit<W> result)
+{
+    bit<W> tmpa = (bit<W>) a;
+    bit<W> tmpb = (bit<W>) a;
+    bit<W> tmpresult = tmpa - tmpb;   // modular arithmetic on type bit<W>
+    if (tmpresult > tmpa) {
+        // This can only be true if the subtraction (tmpa - tmpb)
+        // wrapped around below 0.  You could also use the condition
+        // (tmpb > tmpa).
+        result = (saturating_bit<W>) bit_W_min;
+    } else {
+        result = (saturating_bit<W>) tmpresult;
+    }
+}
+
+// int_W_min is the minimum signed integer value that can be
+// represented in W bits using 2's complement arithmetic.  It has a
+// sign bit of 1, and all other bits 0.
+constant int<W> int_W_min = ((int<W>) 1) << (W-1);
+
+// int_W_max is the maximum signed integer value that can be
+// represented in W bits using 2's complement arithmetic.  It has a
+// sign bit of 0, and all other bits 1.
+constant int<W> int_W_max = int_W_min - 1;
+
+control saturating_int_add(
+    in saturating_int<W> a,
+    in saturating_int<W> b,
+    out saturating_int<W> result)
+{
+    int<W> tmpa = (int<W>) a;
+    int<W> tmpb = (int<W>) a;
+    int<W> tmpresult = tmpa + tmpb;   // modular arithmetic on type int<W>
+
+    // This is the correct result in many cases.  Cases where a
+    // different result is needed are checked below.
+    result = (saturing_int<W>) tmpresult;
+
+    // Note: all comparisons of the form "x < 0" or "x >= 0", where x
+    // is of type int<W>, can be implemented by examining only the
+    // sign bit of x.
+    if (tmpa < 0 && tmpb < 0) {
+        if (tmpresult >= 0) {
+            // modular arithmetic wrapped around below int_W_min
+                result = (saturing_int<W>) int_W_min;
+            }
+    } else if (tmpa >= 0 && tmpb >= 0) {
+        if (tmpresult < 0) {
+            // modular arithmetic wrapped around above int_W_max
+                result = (saturing_int<W>) int_W_max;
+            }
+    }
+    // Two cases remain:
+    // (3) tmpa >= 0 && tmpb < 0
+    // (4) tmpa < 0 && tmpb >= 0
+
+    // In case (3), the arbitrary precision result is in the range
+    // [0, int_W_max] + [int_W_min, -1] -> [int_W_min,
+    // int_W_max-1], so the result is in the range of an int<W>
+    // value.  Case (4) is symmetrical with (3).
+}
+
+control saturating_int_subtract(
+    in saturating_int<W> a,
+    in saturating_int<W> b,
+    out saturating_int<W> result)
+{
+    int<W> tmpa = (int<W>) a;
+    int<W> tmpb = (int<W>) a;
+    int<W> tmpresult = tmpa - tmpb;   // modular arithmetic on type int<W>
+
+    // This is the correct result in many cases.  Cases where a
+    // different result is needed are checked below.
+    result = (saturing_int<W>) tmpresult;
+
+    // Note: all comparisons of the form "x < 0" or "x >= 0", where x
+    // is of type int<W>, can be implemented by examining only the
+    // sign bit of x.
+    if (tmpa < 0 && tmpb >= 0) {
+        if (tmpresult >= 0) {
+            // modular arithmetic wrapped around below int_W_min
+                result = (saturing_int<W>) int_W_min;
+            }
+    } else if (tmpa >= 0 && tmpb < 0) {
+        if (tmpresult < 0) {
+            // modular arithmetic wrapped around above int_W_max
+                result = (saturing_int<W>) int_W_max;
+            }
+    }
+    // Two cases remain:
+    // (3) tmpa >= 0 && tmpb >= 0
+    // (4) tmpa < 0 && tmpb < 0
+
+    // In case (3), the arbitrary precision result is in the range [0,
+    // int_W_max] - [0, int_W_max] -> [-int_W_max, int_W_max], so the
+    // result is in the range of an int<W> value.
+
+    // In case (4), the arbitrary precision result is in the range
+    // [int_W_min, -1] - [int_W_min, -1] -> [int_W_min+1, (-int_W_min)
+    // - 1], so the result is in the range of an int<W> value.
+}
+
+// Multiplication semantics is equivalent to repeated addition.
+
+```
+
