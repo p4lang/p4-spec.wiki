@@ -152,7 +152,7 @@ package PSA_Switch<IH, IM, EH, EM, NM, CI2EM, CE2EM, RESUBM, RECIRCM> (
 And thus one can instantiate any combination of the pipeline without the need of instantiating all the controls:
 
 ```
-PSA_Switch(ingress = my_ingress) main;
+PSA_Switch(my_ingress) main;
 ```
 
 Moreover, since the `pre` and `bqe` are instantiated by default by the architecture, we can remove the need of macro hacks, and declare the switch:
