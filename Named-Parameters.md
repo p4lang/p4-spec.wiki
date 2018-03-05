@@ -32,6 +32,10 @@ We propose the following changes:
 If accepted, the current `@optional` experimental feature will be deprecated in favor of this
 proposal.
 
+### Open issues
+
+- The need for defining a `None` value.
+
 ## Examples
 
 ### Controls
