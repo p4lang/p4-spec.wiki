@@ -24,9 +24,10 @@ We propose the following changes:
   the order in which they were declared. This is similar to C++, except that preceeding optional
   parameters can be fully omitted (as in Python).
 - We only allow optional parameters for some kinds of functions:
-   - Constructors, including extern constructors and package constructors, controls, tables, and parsers
+   - Constructors, including extern constructors and package constructors, controls, and parsers
    - Extern methods
-   - Actions
+- The proposal is restricted to entities that are not exposed at runtime, i.e., control plane APIs
+  do not support optional parameters
 - Optional parameters must be either `in` or directionless
 
 If accepted, the current `@optional` experimental feature will be deprecated in favor of this
