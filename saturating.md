@@ -15,6 +15,12 @@ Note that P4_14 supports saturating arithmetic using the `saturating` modifier a
 counters, registers, Section 9.1.1 in the P4_14 specification v1.0.4 discusses the saturating
 attribute.
 
+### Use cases
+
+The main use case is **saturating counters**: many operations in packet processing require counting
+events: packets, packet bytes, etc. It is much more intuitive to have a counter provide a max
+value, rather than overflow/underflow and wrap-around.
+
 ## Status quo
 
 There is currently no support for saturating arithmetic in P4_16.
