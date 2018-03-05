@@ -143,7 +143,7 @@ declaration can be:
 
 ```
 package PSA_Switch<IH, IM, EH, EM, NM, CI2EM, CE2EM, RESUBM, RECIRCM> (
-    IngressPipeline<IH, IM, NM, CI2EM, RESUBM, RECIRCM> ingress = _,
+    IngressPipeline<IH, IM, NM, CI2EM, RESUBM, RECIRCM> ingress,
     PacketReplicationEngine pre = _,
     EgressPipeline<EH, EM, NM, CI2EM, CE2EM, RECIRCM> egress = _,
     BufferingQueueingEngine bqe = _);
