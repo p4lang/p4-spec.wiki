@@ -25,10 +25,10 @@ value, rather than overflow/underflow and wrap-around.
 
 TODO: provide links to specs
 
+- [Intel® 64 and IA-32 Architectures Software Developer’s Manual](http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-instruction-set-reference-manual-325383.pdf). See page 4-211 (for example).
+- [ARM® AArch32](http://infocenter.arm.com/help/topic/com.arm.doc.dui0801g/DUI0801G_armasm_user_guide.pdf). See Section 3.10.
+- DSPs: [Qualcomm Hexagon](https://github.com/llvm-mirror/llvm/blob/10176786777936911f1c29fbd65215164760c16e/lib/Target/Hexagon/HexagonIntrinsics.td#L335)
 - Barefoot's Tofino
-- Intel MMX
-- ARM
-- DSPs
 
 ## Status quo
 
