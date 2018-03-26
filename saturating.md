@@ -200,12 +200,10 @@ control saturating_bit_add(
     in saturating_bit<W> b,
     out saturating_bit<W> result)
 {
-    bit<W> tmpa = (bit<W>) a;
-    bit<W> tmpb = (bit<W>) a;
-    bit<W> tmpresult = tmpa + tmpb;   // modular arithmetic on type bit<W>
-    if (tmpresult < tmpa) {
-        // This can only be true if the addition (tmpa + tmpb) wrapped
-        // around from the max value reprentable using bit<W>.
+    bit<W+1> tmpa = (bit<W+1>) a;
+    bit<W+1> tmpb = (bit<W+1>) b;
+    bit<W+1> tmpresult = tmpa + tmpb;   // modular arithmetic on type bit<W+1>
+    if (tmpresult > bit_W_max) {
         result = (saturating_bit<W>) bit_W_max;
     } else {
         result = (saturating_bit<W>) tmpresult;
@@ -217,13 +215,10 @@ control saturating_bit_subtract(
     in saturating_bit<W> b,
     out saturating_bit<W> result)
 {
-    bit<W> tmpa = (bit<W>) a;
-    bit<W> tmpb = (bit<W>) a;
-    bit<W> tmpresult = tmpa - tmpb;   // modular arithmetic on type bit<W>
-    if (tmpresult > tmpa) {
-        // This can only be true if the subtraction (tmpa - tmpb)
-        // wrapped around below 0.  You could also use the condition
-        // (tmpb > tmpa).
+    bit<W+1> tmpa = (bit<W+1>) a;
+    bit<W+1> tmpb = (bit<W+1>) b;
+    bit<W+1> tmpresult = tmpa - tmpb;   // modular arithmetic on type bit<W>
+    if (tmpb > tmpa) {
         result = (saturating_bit<W>) bit_W_min;
     } else {
         result = (saturating_bit<W>) tmpresult;
@@ -246,7 +241,7 @@ control saturating_int_add(
     out saturating_int<W> result)
 {
     int<W> tmpa = (int<W>) a;
-    int<W> tmpb = (int<W>) a;
+    int<W> tmpb = (int<W>) b;
     int<W> tmpresult = tmpa + tmpb;   // modular arithmetic on type int<W>
 
     // This is the correct result in many cases.  Cases where a
@@ -283,7 +278,7 @@ control saturating_int_subtract(
     out saturating_int<W> result)
 {
     int<W> tmpa = (int<W>) a;
-    int<W> tmpb = (int<W>) a;
+    int<W> tmpb = (int<W>) b;
     int<W> tmpresult = tmpa - tmpb;   // modular arithmetic on type int<W>
 
     // This is the correct result in many cases.  Cases where a
