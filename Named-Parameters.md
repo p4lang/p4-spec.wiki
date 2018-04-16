@@ -30,6 +30,20 @@ We propose the following changes:
   do not support optional parameters
 - Optional parameters must be either `in` or directionless
 
+Discussion on 4/16:
+- explicitly say controls and parser at runtime
+- why do we restrict to non-control plane APIs visible entities?
+  - requires language bindings in the API
+  - done for simplicity
+- where are the default (don't care) values defined.
+- expand the example for to include control
+- action params: what does the '_' mean?
+- how about things that produce an out value?
+- mixing named/unnamed parameters -- clear description of restrictions
+  - examples on invocations
+- overloading
+- Mihai to give some examples
+
 If accepted, the current `@optional` experimental feature will be deprecated in favor of this
 proposal.
 
