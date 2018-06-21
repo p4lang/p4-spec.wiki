@@ -30,7 +30,7 @@ We agreed to merge this PR.
 
 This PR has already been merged.
 
-Biger issues
+Bigger issues
 ------------
 
 * Serializable enums (https://github.com/p4lang/p4-spec/pull/615)
