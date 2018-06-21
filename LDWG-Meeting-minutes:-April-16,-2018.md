@@ -12,7 +12,7 @@
 - Chris Sommers (Keysight)
 - Han Wang (Barefoot)
 - Bo Liu (?)
-- Sksodhi (?)
+- Sksodhi (Juniper)
 
 # 5 minutes: Announcements (Nate and Gordon)
 - Workshop on in-kernel networking; interested in P4; ping Nate for an invite.
