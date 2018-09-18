@@ -33,6 +33,8 @@ Slide title: Use Case 1/4: Basic NIC ingress and egress
 Q: Does this involve TCP offload?
 Gordon: Not this use case, but wait for a later one.
 
+Slide title: Use Case 2/4: Direct egress to ingress bridging
+
 Note the latency actually _reduced_ in this case.  Probably due to
 DPDK inefficiencies at software boundaries, and partly due to the
 FPGA-accelerated application logic having lower latency.
