@@ -17,7 +17,7 @@
 
 ## Agenda
 
-Gordon presented from a slide deck he had prepared.  Below are very
+Gordon presented from a [slide deck](https://github.com/p4lang/p4-spec/wiki/P4-NIC-background.pptx) he had prepared.  Below are very
 brief notes on a few of the slides, not intended to capture all of the
 discussion.
 
