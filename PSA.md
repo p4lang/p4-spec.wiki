@@ -18,6 +18,7 @@
 - [Aug 1, 2018](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Aug-1,-2018)
 - [Aug 15, 2018](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Aug-15,-2018)
 - [Sep 12, 2018](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Sept-12,-2018)
+- [Sep 26, 2018](https://github.com/p4lang/p4-spec/wiki/PSA-Meeting-Minutes-Sep-26,-2018)
 
 # Tutorials
 - [Resubmit](https://github.com/p4lang/p4-spec/wiki/How-to-do-resubmit-in-PSA%3F)
