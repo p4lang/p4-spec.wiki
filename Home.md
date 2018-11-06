@@ -4,7 +4,7 @@ Current versions of the spec are generated on merges into the master branch on [
 
 # LDWG
 
-Discussion materials, meeting minutes are available [here](https://github.com/p4lang/p4-spec/wiki/LDWG)
+Discussion materials, meeting minutes are available [here](https://github.com/p4lang/p4-spec/wiki/Language-Design-Working-Group)
 
 # PSA
 
