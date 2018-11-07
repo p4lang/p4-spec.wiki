@@ -6,7 +6,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Useful generics using some form of type constraints | | @jnfoster |
 | A corner case in the slice operator applied to signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut |
-| A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster |
+| A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @cc10512 |
 | Structure initializers with named fields; there is now some support in the IR to make this easier | [#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |
 | Allow structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh |
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw |
