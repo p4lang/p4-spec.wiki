@@ -2,7 +2,8 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 
 | Topic | References | Owner |
-|-------|------------|---------
+|-------|------------|---------|
+| Naming table key fields in the control-plane | [#691](https://github.com/p4lang/p4-spec/issues/691) | @antoninbas |
 | Useful generics using some form of type constraints | | @jnfoster |
 | A corner case in the slice operator applied to signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut |
