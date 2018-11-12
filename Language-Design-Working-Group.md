@@ -1,35 +1,36 @@
 This is the list of topics under discussion considered for inclusion in P4-16 1.2:
 
 
-| Topic | References | Owner |
-|-------|------------|---------|
-| Naming table key fields in the control-plane | [#691](https://github.com/p4lang/p4-spec/issues/691) | @antoninbas |
-| Useful generics using some form of type constraints | | @jnfoster |
-| A corner case in the slice operator applied to signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut |
-| Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut |
-| A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @cc10512 |
-| Structure initializers with named fields; there is now some support in the IR to make this easier | [#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |
-| Allow structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh |
-| Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw |
-| Structure overlays | [#656](https://github.com/p4lang/p4-spec/pull/656) | @mbudiu-vmw |
-| Deprecated annotation | [#655](https://github.com/p4lang/p4-spec/pull/655) | @mbudiu-vmw |
-| Computed bit-widths | [#641](https://github.com/p4lang/p4-spec/pull/641) | @mbudiu-vmw |
-| Default values for type parameters | [#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw |
-| Documenting/standardizing the IR | | Chris Sommers |
-| Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | |
-| Support conditionals in actions | [#644](https://github.com/p4lang/p4c/issues/644) | N/A |
-| Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A |
-| Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [#1175](https://github.com/p4lang/p4c/issues/1175) [#1468](https://github.com/p4lang/p4c/pull/1468) [#1284](https://github.com/p4lang/p4c/pull/1284) | N/A |
-| assert and assume | [#1548](https://github.com/p4lang/p4c/issues/1548) | N/A |
-| logging | | N/A |
-| Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A |
-| Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A |
-| Run-time int values | [#347](https://github.com/p4lang/p4-spec/issues/347) | N/A |
-| Defining operations in varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A |
-| Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | N/A |
-| Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A |
-| Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A |
-| Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A |
+| Topic | References | Owner | PR |
+|-------|------------|---------|--|
+| Deprecated annotation | | @mbudiu-vmw | [#655](https://github.com/p4lang/p4-spec/pull/655)  |
+| Computed bit-widths | | @mbudiu-vmw | [#641](https://github.com/p4lang/p4-spec/pull/641) |
+| Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
+| Naming table key fields in the control-plane | [#691](https://github.com/p4lang/p4-spec/issues/691) | @antoninbas | |
+| Useful generics using some form of type constraints | | @jnfoster | |
+| A corner case in the slice operator applied to signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut | |
+| Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | |
+| A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @cc10512 | |
+| Structure initializers with named fields; there is now some support in the IR to make this easier | [#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |  | 
+| Allow structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | |
+| Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | |
+| Default values for type parameters | [#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
+| Documenting/standardizing the IR | | Chris Sommers | |
+| Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
+| Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | N/A | |
+| Support conditionals in actions | [#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
+| Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
+| Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [#1175](https://github.com/p4lang/p4c/issues/1175) [#1468](https://github.com/p4lang/p4c/pull/1468) [#1284](https://github.com/p4lang/p4c/pull/1284) | N/A | |
+| assert and assume | [#1548](https://github.com/p4lang/p4c/issues/1548) | N/A | |
+| logging | | N/A | |
+| Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
+| Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
+| Run-time int values | [#347](https://github.com/p4lang/p4-spec/issues/347) | N/A | |
+| Defining operations in varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | |
+| Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | N/A | |
+| Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | |
+| Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | |
+| Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | |
 --------------------------------------------------------
 
 # Meeting Minutes
