@@ -15,8 +15,8 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | |
 | Default values for type parameters | [#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
+| Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
-| Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | N/A | |
 | Support conditionals in actions | [#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [#1175](https://github.com/p4lang/p4c/issues/1175) [#1468](https://github.com/p4lang/p4c/pull/1468) [#1284](https://github.com/p4lang/p4c/pull/1284) | N/A | |
