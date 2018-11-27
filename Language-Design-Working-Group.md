@@ -4,7 +4,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
 | Deprecated annotation | | @mbudiu-vmw | [#655](https://github.com/p4lang/p4-spec/pull/655)  |
-| Computed bit-widths | | @mbudiu-vmw | [#641](https://github.com/p4lang/p4-spec/pull/641) |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Naming table key fields in the control-plane | [#691](https://github.com/p4lang/p4-spec/issues/691) | @antoninbas | |
 | Useful generics using some form of type constraints | | @jnfoster | |
