@@ -1,4 +1,4 @@
-This is the list of topics under discussion considered for inclusion in P4-16 1.2:
+This is the list of topics under discussion considered for inclusion in P4-16 1.2.0:
 
 
 | Topic | References | Owner | PR |
