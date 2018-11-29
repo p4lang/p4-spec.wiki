@@ -6,7 +6,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Deprecated annotation | | @mbudiu-vmw | [#655](https://github.com/p4lang/p4-spec/pull/655)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) |
-| Naming table key fields in the control-plane | [#691](https://github.com/p4lang/p4-spec/issues/691) | @antoninbas | |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster | |
