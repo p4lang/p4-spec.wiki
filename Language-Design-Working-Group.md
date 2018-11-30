@@ -7,20 +7,20 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | [#704](https://github.com/p4lang/p4-spec/pull/704) |
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) |
-| Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | @mbudiu-vmw | [#705](https://github.com/p4lang/p4-spec/pull/705) |
+| Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | @mbudiu-vmw | [#705](https://github.com/p4lang/p4-spec/pull/705), [p4c#1617](https://github.com/p4lang/p4c/pull/1617) |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster | |
-| Structure initializers with named fields; there is now some support in the IR to make this easier | [#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |  | 
+| Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |  | 
 | Allow structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | |
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | |
-| Default values for type parameters | [#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
+| Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
-| Support conditionals in actions | [#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
+| Support conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
-| Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [#1175](https://github.com/p4lang/p4c/issues/1175) [#1468](https://github.com/p4lang/p4c/pull/1468) [#1284](https://github.com/p4lang/p4c/pull/1284) | N/A | |
-| assert and assume | [#1548](https://github.com/p4lang/p4c/issues/1548) | N/A | |
+| Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | N/A | |
+| assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | N/A | |
 | logging | | N/A | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
