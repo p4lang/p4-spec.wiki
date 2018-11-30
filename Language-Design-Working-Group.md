@@ -8,12 +8,12 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | [#704](https://github.com/p4lang/p4-spec/pull/704) |
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) |
 | Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | @mbudiu-vmw | [#705](https://github.com/p4lang/p4-spec/pull/705), [p4c#1617](https://github.com/p4lang/p4c/pull/1617) |
+| Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster | |
 | Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |  | 
 | Allow structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | |
-| Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
