@@ -5,6 +5,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 |-------|------------|---------|--|
 | Deprecated annotation | | @mbudiu-vmw | [#655](https://github.com/p4lang/p4-spec/pull/655)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
+| Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | [#704](https://github.com/p4lang/p4-spec/pull/704) |
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | |
@@ -14,7 +15,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | |
 | Default values for type parameters | [#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
-| Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Support conditionals in actions | [#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
@@ -24,7 +24,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
 | Run-time int values | [#347](https://github.com/p4lang/p4-spec/issues/347) | N/A | |
-| Defining operations in varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | |
+| Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | |
 | Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | N/A | |
 | Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | |
