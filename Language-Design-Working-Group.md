@@ -24,7 +24,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | logging | | N/A | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
-| Run-time int values | [#347](https://github.com/p4lang/p4-spec/issues/347) | N/A | |
 | Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | |
 | Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | |
