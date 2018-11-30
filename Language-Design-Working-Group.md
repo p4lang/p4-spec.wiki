@@ -6,7 +6,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Deprecated annotation | | @mbudiu-vmw | [#655](https://github.com/p4lang/p4-spec/pull/655) [p4c#942](https://github.com/p4lang/p4c/pull/942) |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | [#704](https://github.com/p4lang/p4-spec/pull/704) [p4c#1600](https://github.com/p4lang/p4c/pull/1600) |
-| Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) |
+| Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
 | Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | @mbudiu-vmw | [#705](https://github.com/p4lang/p4-spec/pull/705), [p4c#1617](https://github.com/p4lang/p4c/pull/1617) |
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 | Useful generics using some form of type constraints | | @jnfoster | |
