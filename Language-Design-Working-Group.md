@@ -16,6 +16,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |  | 
 | Allow structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |
+| Use parser, control, package as type parameter | [p4c#1604](https://github.com/p4lang/p4c/issues/1604) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Support conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
