@@ -12,7 +12,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#712](https://github.com/p4lang/p4-spec/pull/712) |
 | Free-form annotations | [#695](https://github.com/p4lang/p4-spec/issues/695) | @liujed | [p4c#1614](https://github.com/p4lang/p4c/pull/1614) |
 | Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw |  | 
-| Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c@1623](https://github.com/p4lang/p4c/pull/1623) |
+| Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c#1623](https://github.com/p4lang/p4c/pull/1623) |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster | |
