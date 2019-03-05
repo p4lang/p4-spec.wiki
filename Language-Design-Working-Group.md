@@ -17,7 +17,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster, @jafingerhut, @mbudiu-vmw | [#718](https://github.com/p4lang/p4-spec/issues/718) |
 | Use parser, control, package as type parameter | [p4c#1604](https://github.com/p4lang/p4c/issues/1604) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
-| Implementing resubmit & recirculate | [p4c#1669](https://github.com/p4lang/p4c/issues/1669) | mbudiu-vmw | |
 | Left-values: lists and structure initializers | | @mbudiu-vmw | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
