@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-| Left-values: lists and structure initializers | | @mbudiu-vmw | |
 | Externs as constructor parameters| https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters| @cc10512 || 
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
@@ -18,9 +17,10 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628) | @jnfoster, @jafingerhut, @mbudiu-vmw | [#718](https://github.com/p4lang/p4-spec/issues/718) |
 | Use parser, control, package as type parameter | [p4c#1604](https://github.com/p4lang/p4c/issues/1604) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
+| Implementing resubmit & recirculate | [p4c#1669](https://github.com/p4lang/p4c/issues/1669) | mbudiu-vmw | |
+| Left-values: lists and structure initializers | | @mbudiu-vmw | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
-| Implementing resubmit & recirculate | [p4c#1669](https://github.com/p4lang/p4c/issues/1669) | mbudiu-vmw | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | N/A | |
 | assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | N/A | |
