@@ -9,8 +9,9 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c#1623](https://github.com/p4lang/p4c/pull/1623) [#719](https://github.com/p4lang/p4-spec/pull/719) |
+| Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Externs as constructor parameters| [Wiki](https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters) | @cc10512 || 
-| Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
+| assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | [p4c#1799](https://github.com/p4lang/p4c/pull/1799) |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Useful generics using some form of type constraints | | @jnfoster | |
@@ -22,7 +23,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | N/A | |
-| assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | N/A | |
 | logging | | N/A | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
