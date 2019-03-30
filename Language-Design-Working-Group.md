@@ -3,14 +3,14 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-| Externs as constructor parameters| [Wiki](https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters) | @cc10512 || 
-| Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
-| Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
-| Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#712](https://github.com/p4lang/p4-spec/pull/712), [p4c#1751](https://github.com/p4lang/p4c/pull/1751) |
-| Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
+| Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
+| Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
+| Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c#1623](https://github.com/p4lang/p4c/pull/1623) [#719](https://github.com/p4lang/p4-spec/pull/719) |
+| Externs as constructor parameters| [Wiki](https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters) | @cc10512 || 
+| Structure initializers with named fields; there is now some support in the IR to make this easier | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Useful generics using some form of type constraints | | @jnfoster | |
