@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
+| InvalidParserArgument error | [#743](https://github.com/p4lang/p4-spec/pull/743) | @jafingerhut | [p4c#1771](https://github.com/p4lang/p4-spec/issues/1771) |
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#712](https://github.com/p4lang/p4-spec/pull/712), [p4c#1751](https://github.com/p4lang/p4c/pull/1751) |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
