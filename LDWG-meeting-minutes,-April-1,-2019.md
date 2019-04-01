@@ -1,13 +1,13 @@
 # Attendees
 
-Mario Baldi (Cisco)
-Mihai Budiu (VMware)
-Chris Dodd (Barefoot)
-Andy Fingerhut (Cisco)
-Nate Foster (Cornell)
-Jed Liu (Barefoot)
-Antonin Bas (Barefoot)
-Han Wang (Barefoot)
+* Mario Baldi (Cisco)
+* Mihai Budiu (VMware)
+* Chris Dodd (Barefoot)
+* Andy Fingerhut (Cisco)
+* Nate Foster (Cornell)
+* Jed Liu (Barefoot)
+* Antonin Bas (Barefoot)
+* Han Wang (Barefoot)
 
 # Invalid Parser Arguments
 
