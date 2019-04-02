@@ -4,7 +4,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
-| Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#712](https://github.com/p4lang/p4-spec/pull/712), [p4c#1751](https://github.com/p4lang/p4c/pull/1751) |
+| Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#750](https://github.com/p4lang/p4-spec/pull/750), [p4c#1751](https://github.com/p4lang/p4c/pull/1751) |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
 | Intrinsic metadata from P4-14 to P4-16 | [p4c#1694](https://github.com/p4lang/p4c/issues/1694) | @mbudiu-vmw | [p4c#1704](https://github.com/p4lang/p4c/pull/1704) |
