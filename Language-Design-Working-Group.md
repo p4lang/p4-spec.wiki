@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-| InvalidParserArgument error | [#743](https://github.com/p4lang/p4-spec/pull/743) | @jafingerhut | [p4c#1771](https://github.com/p4lang/p4c/issues/1771) |
 | Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 | Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#712](https://github.com/p4lang/p4-spec/pull/712), [p4c#1751](https://github.com/p4lang/p4c/pull/1751) |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
@@ -36,6 +35,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | [Merged] Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | @mbudiu-vmw | [#705](https://github.com/p4lang/p4-spec/pull/705), [p4c#1617](https://github.com/p4lang/p4c/pull/1617) |
 | [Merged] Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | [#704](https://github.com/p4lang/p4-spec/pull/704) [p4c#1600](https://github.com/p4lang/p4c/pull/1600) |
 | [Merged] Free-form annotations | [#695](https://github.com/p4lang/p4-spec/issues/695) | @liujed | [p4c#1614](https://github.com/p4lang/p4c/pull/1614), [#724](https://github.com/p4lang/p4-spec/pull/724) |
+| [Merged] InvalidParserArgument error | [#743](https://github.com/p4lang/p4-spec/pull/743) | @jafingerhut | [p4c#1771](https://github.com/p4lang/p4c/issues/1771) |
 --------------------------------------------------------
 
 # Meeting Minutes
