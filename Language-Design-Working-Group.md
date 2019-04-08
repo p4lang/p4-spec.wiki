@@ -13,7 +13,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Externs as constructor parameters| [Wiki](https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters) | @cc10512 || 
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
-| Left-values: lists and structure initializers | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
+| List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
 | assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | [p4c#1799](https://github.com/p4lang/p4c/pull/1799) |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
