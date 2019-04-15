@@ -11,7 +11,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | mark_to_drop does not work | [p4c#1828](https://github.com/p4lang/p4c/issues/1828) | @mbudiu-vmw, @antonibas, @jafinterhut | [p4c#1835](https://github.com/p4lang/p4c/pull/1835) |
 | Intrinsic metadata from P4-14 to P4-16 | [p4c#1694](https://github.com/p4lang/p4c/issues/1694) | @mbudiu-vmw | [p4c#1704](https://github.com/p4lang/p4c/pull/1704) |
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
-| Externs as constructor parameters| [Wiki](https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters) | @cc10512 || 
+| Externs as constructor parameters| [Wiki](https://github.com/p4lang/p4-spec/wiki/Externs-as-constructor-parameters) | @cc10512 | [#744](https://github.com/p4lang/p4-spec/issues/744)| 
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
 | assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | [p4c#1799](https://github.com/p4lang/p4c/pull/1799) |
