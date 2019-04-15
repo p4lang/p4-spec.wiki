@@ -1,5 +1,6 @@
 # Attendees
 
+* Antonin Bas (Barefoot)
 * Mihai Budiu (VMware)
 * Calin Cascaval (Barefoot)
 * Andy Fingerhut (Cisco)
