@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-| Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
+
 | Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c#1623](https://github.com/p4lang/p4c/pull/1623) [#719](https://github.com/p4lang/p4-spec/pull/719) |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
@@ -37,6 +37,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | [Merged] Free-form annotations | [#695](https://github.com/p4lang/p4-spec/issues/695) | @liujed | [p4c#1614](https://github.com/p4lang/p4c/pull/1614), [#724](https://github.com/p4lang/p4-spec/pull/724) |
 | [Merged] InvalidParserArgument error | [#743](https://github.com/p4lang/p4-spec/pull/743) | @jafingerhut | [p4c#1771](https://github.com/p4lang/p4c/issues/1771) |
 | [Merged] Statically determining the size of a header | [#660](https://github.com/p4lang/p4-spec/issues/660) | @jafingerhut | [#750](https://github.com/p4lang/p4-spec/pull/750), [p4c#1751](https://github.com/p4lang/p4c/pull/1751) |
+| [Merged] Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 --------------------------------------------------------
 
 # Meeting Minutes
