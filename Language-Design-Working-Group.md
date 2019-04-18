@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-
 | Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c#1623](https://github.com/p4lang/p4c/pull/1623) [#719](https://github.com/p4lang/p4-spec/pull/719) |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) |
