@@ -1,7 +1,7 @@
 # Design
 * We conflate modules and compilation units. That is, each file `f.p4` is module.
 
-* Files are searched in a standard order -- e.g., according to an environment variable like `$P4PATH`.
+* Files are searched in a standard order -- e.g., according to an environment variable like `$P4PATH` and/or command-line arguments to the `p4c` compiler.
 
 * We still run `cpp` over each file before loading. However, this will be discouraged, and we hope soon become uneccessary.
 
