@@ -30,6 +30,9 @@
     from f import *;
    // @jafingerhut argues against this.
    // However, this would let us say that the compiler automagically does `from core import *`
+   // We could consider making core, and perhaps also one architecture per program, as a special
+   // case that behaves like `from core import *`, but still not let the P4 developer write
+   // `from foo import *` for any other modules.
    ```
 
 * A few issues to think about:
