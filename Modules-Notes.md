@@ -22,13 +22,19 @@
     * 
     ```
     import f as g;
-    // can now reference g.x and g.y
+    // can now reference g.x and g.y, especially handy if instead of 'f' it is 'some_very_long_module_name'
     ```
 
     * 
     ```
     from f import x,y;
     // can now reference x and y
+    ```
+
+    * 
+    ```
+    from f import x as a, y as b;
+    // can now reference f.x using name a, and f.b using name b
     ```
 
     * 
