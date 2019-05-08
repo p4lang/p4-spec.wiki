@@ -5,6 +5,10 @@
 
     * It would be simplest to restrict that for every name `foo`, importing module `foo` will always correspond to the file `foo.p4` in the first directory of `$P4PATH` that contains such a file, ignoring any identically named files in later directories of `$P4PATH`.  Also, for a single execution of the compiler, there is only one value for `$P4PATH`, i.e. no way to temporarily modify `$P4PATH` for part of the compilation run, or when compiling some modules vs. other modules.
 
+    * Should `import foo.bar` be allowed, and become searching for a file `foo/bar.p4` inside of a directory in `$P4PATH`?
+
+    * A question was raised about dealing with multiple versions of the same module, with different versions imported from different other modules, e.g. top level program A imports modules B and C.  B imports module D version 28, but C imports module D version 31.  Proposal: If someone has specific ideas on how to address this, please describe them.  It is far simpler to just require that for every module name, there is a single version of it that is first in `$P4PATH`, no matter where it is imported from, and the P4 developer is responsible for arranging that it is the version they want to use everywhere in their program.  I am not aware of _any_ language with modules that has a good answer to using multiple versions of the same library/module from different parts of a program, other than explicitly giving them different names from each other, e.g. D_version_28 and D_version_31.
+
 * We still run `cpp` over each file before loading. However, this will be discouraged, and we hope soon become unnecessary.
 
 * We import modules by name in a P4 Program.
