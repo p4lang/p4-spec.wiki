@@ -22,7 +22,7 @@
     import feature_foo_lib as foo;
     end_compile_time_if
     ```
-    - If such a `compile_time_if` was _only_ useful for the purpose of controlling which import statements are "active" and which are not, then it still seems to me that one of the most common use cases for #ifdef remains -- conditionally including or leaving out arbitrary lines of code, e.g. within controls or parsers.  Question to those who would like to deprecate cpp: would you propose that `compile_time_if` be usable in arbitrary places like `#ifdef` can be?  If so, why is that better than using `cpp`?
+    - If such a `compile_time_if` was _only_ useful for the purpose of controlling which import statements are "active" and which are not, then it still seems that one of the most common use cases for `#ifdef` remains -- conditionally including or leaving out arbitrary lines of code, e.g. within controls or parsers.  Question to those who would like to deprecate cpp: would you propose that `compile_time_if` be usable in arbitrary places like `#ifdef` can be?  If so, why is that better than using `cpp`?
 
 * We import modules by name in a P4 Program.
 
