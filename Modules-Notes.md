@@ -65,7 +65,7 @@
 * What is in a name?
     - Multiple extern functions and/or actions can be defined with the same name but different signatures, with p4c as of 2019-May-08.  Should import/export allow selection of individual signatures, or is importing all/none of those by the name good enough?
     - p4c 2019-May-08 allows one to define a control with the same name as an extern function, e.g. `clone` is an extern function in v1model.p4 include file, but in a program that includes v1model.p4 there is no error if you define a control with the name `clone`, too.  Should this be disallowed by `p4c`?  If it should be allowed, should there be a way to import the extern function `clone` but not the control `clone`, or vice versa?  Or do they both always get imported together because they have the same name?
-    - I have not tested extensively with other combinations of "kinds" of top level things and whether they can have the same name or not, but it seems worth thinking about that and how it affects importing/exporting of names.
+    - [@jafingerhut] I have not tested extensively with other combinations of "kinds" of top level things and whether they can have the same name or not, but it seems worth thinking about that and how it affects importing/exporting of names.  Proposal: Modify p4c to disallow different "kinds" of things from having the same name, where it is allowed today.
 
 
 * A few issues to think about:
