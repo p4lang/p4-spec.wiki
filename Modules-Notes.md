@@ -5,11 +5,24 @@
 
     * It would be simplest to restrict that for every name `foo`, importing module `foo` will always correspond to the file `foo.p4` in the first directory of `$P4PATH` that contains such a file, ignoring any identically named files in later directories of `$P4PATH`.  Also, for a single execution of the compiler, there is only one value for `$P4PATH`, i.e. no way to temporarily modify `$P4PATH` for part of the compilation run, or when compiling some modules vs. other modules.
 
-    * Should `import foo.bar` be allowed, and become searching for a file `foo/bar.p4` inside of a directory in `$P4PATH`?
+    * Should `import foo.bar` be allowed, and become searching for a file `foo/bar.p4` inside of a directory in `$P4PATH`?  I cannot think of any problems this would introduce, and for some "multi-module libraries" could be a useful way to let the authors of those libraries provide a directory tree of files, not restricting them to put all source files in the same directory.
 
     * A question was raised about dealing with multiple versions of the same module, with different versions imported from different other modules, e.g. top level program A imports modules B and C.  B imports module D version 28, but C imports module D version 31.  Proposal: If someone has specific ideas on how to address this, please describe them.  It is far simpler to just require that for every module name, there is a single version of it that is first in `$P4PATH`, no matter where it is imported from, and the P4 developer is responsible for arranging that it is the version they want to use everywhere in their program.  I am not aware of _any_ language with modules that has a good answer to using multiple versions of the same library/module from different parts of a program, other than explicitly giving them different names from each other, e.g. D_version_28 and D_version_31.
 
-* We still run `cpp` over each file before loading. However, this will be discouraged, and we hope soon become unnecessary.
+* We still run `cpp` over each file before loading.
+    - Opinions differ on whether `cpp` is a hack that should be deprecated and made unnecessary, vs. a useful technique that is sometimes a reasonable tool for the job.
+    - It has been suggested that this proposal could add conditional importing of modules, e.g. perhaps something like this:
+    ```
+    const bool ENABLE_FEATURE_FOO = true;
+    // compile_time_if is a placeholder name.  It is similar to #ifdef but
+    // is not special to cpp.
+    // Note that unlike #ifdef, compile_time_if can examine the values of P4_16 compile-time
+    // constants like ENABLE_FEATURE_FOO.
+    compile_time_if ENABLE_FEATURE_FOO
+    import feature_foo_lib as foo;
+    end_compile_time_if
+    ```
+    - If such a `compile_time_if` was _only_ useful for the purpose of controlling which import statements are "active" and which are not, then it still seems to me that one of the most common use cases for #ifdef remains -- conditionally including or leaving out arbitrary lines of code, e.g. within controls or parsers.  Question to those who would like to deprecate cpp: would you propose that `compile_time_if` be usable in arbitrary places like `#ifdef` can be?  If so, why is that better than using `cpp`?
 
 * We import modules by name in a P4 Program.
 
