@@ -60,6 +60,14 @@
    // `from foo import *` for any other modules.
    ```
 
+* Proposal: The things in a module B that might be imported by another module A must be explicitly exported in B.  By default, all names in B are private to it.  `export *;` would be allowed for module authors that want everything in it to be importable from others.  As long as there is no `from B import *;`, additions of new names to B cannot thereby cause name conflicts in modules that import B.
+
+* What is in a name?
+    - Multiple extern functions and/or actions can be defined with the same name but different signatures, with p4c as of 2019-May-08.  Should import/export allow selection of individual signatures, or is importing all/none of those by the name good enough?
+    - p4c 2019-May-08 allows one to define a control with the same name as an extern function, e.g. `clone` is an extern function in v1model.p4 include file, but in a program that includes v1model.p4 there is no error if you define a control with the name `clone`, too.  Should this be disallowed by `p4c`?  If it should be allowed, should there be a way to import the extern function `clone` but not the control `clone`, or vice versa?  Or do they both always get imported together because they have the same name?
+    - I have not tested extensively with other combinations of "kinds" of top level things and whether they can have the same name or not, but it seems worth thinking about that and how it affects importing/exporting of names.
+
+
 * A few issues to think about:
     - Do we write `import core` ? Or do we just automatically import and open that module?
     - Do we write `import v1model` ?
