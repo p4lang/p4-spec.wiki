@@ -33,8 +33,8 @@
 
     * 
     ```
-    from f import x as a, y as b;
-    // can now reference f.x using name a, and f.b using name b
+    from f import x as a, y as b, z;
+    // can now reference f.x using name a, and f.y using name b, and f.z using name z
     ```
 
     * 
