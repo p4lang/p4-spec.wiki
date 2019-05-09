@@ -120,3 +120,7 @@
     - Should a module that is imported be allowed to have top level instantiations of extern objects, parsers, controls, or packages?  Proposal: Yes.  If yes, and if a module like E in the example above is imported from multiple other places has such instantiations, should that imply exactly one instantiation of each of those objects, or once for each time that E is imported (3 in the example above)?  Proposal: Exactly one instantiation seems simpler to implement and reason about, and still useful.
 
 * Should A be allowed to have multiple import statements for the same module B?  If so, what does that mean?  Proposal: It is allowed, and simply creates more aliases for the same objects of B inside of A.  In the directed acyclic graph described in the issue above, it is simply multiple edges from A to B.
+
+* Module name conventions?
+    - Some discussion on Java style `com.mycompany.module-name` names vs. Python's more "free wheeling" approach, that in most cases seems to work fairly well because people are discouraged from colliding with names for anything that is published: https://stackoverflow.com/questions/709036/why-do-languages-like-java-use-hierarchical-package-names-while-python-does-not
+    - There is some discussion of an "ownership rule" for Python package names in PEP 423 here: https://www.python.org/dev/peps/pep-0423/ but I do not know if there is any kind of "official registry" for who owns what Python package names.  Perhaps not.
