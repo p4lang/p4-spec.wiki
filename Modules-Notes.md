@@ -11,6 +11,9 @@
 
 * We still run `cpp` over each file before loading.
     - Opinions differ on whether `cpp` is a hack that should be deprecated and made unnecessary, vs. a useful technique that is sometimes a reasonable tool for the job.
+    - Should `cpp` "include path" be the same for every module compiled in a single invocation of the compiler?
+        - If yes, then note that if a module is provided spread over multiple files, and two modules both do `#include "defs.h"`, where `defs.h` is a common file name in both module implementations, but they differ, then if you are lucky compilation will give an error, or if unlucky your compiled code will be wrong.  We could have a lint-like tool or customization to `cpp` that warns about such name conflicts, which prevents the silent wrong compiler results, but would still require the developer to rename include files to make them unique across a project.
+        - If no, then it seems like we would need a way to specify an independent `cpp` include path for each module.  Should there be some kind of per-module file containing its own private additions to the include path?  If so, should the module-specific files always be used in preference to the "project wide" include path?  Probably yes.  Even then, accidentally naming a project-wide include file the same as one inside a project could lead to hard-to-diagnose problems, and a warning like that mentioned in the previous bullet could be useful.
     - It has been suggested that this proposal could add conditional importing of modules, e.g. perhaps something like this:
     ```
     const bool ENABLE_FEATURE_FOO = true;
