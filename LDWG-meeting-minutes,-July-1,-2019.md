@@ -96,7 +96,7 @@
 * Reference:
 - https://github.com/p4lang/p4-spec/issues/561
 
-** Action Item:** Mihai to have a pass and we'll revisit.
+* **Action Item:** Mihai to have a pass and we'll revisit.
 
 # Open Discussion
 - Andy: When does language allow multiple objects to have the same name (e.g., `control`s, `action`s, etc.)?
