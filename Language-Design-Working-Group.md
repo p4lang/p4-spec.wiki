@@ -7,17 +7,16 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw, @liujed | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) [p4c#1947](https://github.com/p4lang/p4c/pull/1947) |
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
-| List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
-| assert and assume (merged into bmv2 and p4c as part of v1model and psa -- Should it be added to language spec?) | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | [p4c#1859](https://github.com/p4lang/p4c/pull/1859) |
-| Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
-| Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
+| Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | @jafingerhut | [p4-spec#765]| Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes) | @jnfoster, @jafingerhut, @mbudiu-vmw | [#718](https://github.com/p4lang/p4-spec/issues/718) |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw | |
 | Use parser, control, package as type parameter | [p4c#1604](https://github.com/p4lang/p4c/issues/1604) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
+| List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
+| Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
-| Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | @jafingerhut | [p4-spec#765](https://github.com/p4lang/p4-spec/issues/765) |
+(https://github.com/p4lang/p4-spec/issues/765) |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
 | logging | | N/A | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
@@ -35,6 +34,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | [Merged] Int type | [#331](https://github.com/p4lang/p4-spec/issues/331) | @mbudiu-vmw | [#706](https://github.com/p4lang/p4-spec/pull/706) [p4c#1618](https://github.com/p4lang/p4c/pull/1618) |
 | [Merged] Allow simple structs in headers | [#383](https://github.com/p4lang/p4-spec/issues/383) | @hesingh | [p4c#1623](https://github.com/p4lang/p4c/pull/1623) [#719](https://github.com/p4lang/p4-spec/pull/719) |
 | [Merged] Intrinsic metadata from P4-14 to P4-16 | [p4c#1694](https://github.com/p4lang/p4c/issues/1694) | @mbudiu-vmw | [p4c#1704](https://github.com/p4lang/p4c/pull/1704) |
+| [Merged] assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | [p4c#1859](https://github.com/p4lang/p4c/pull/1859) |
 --------------------------------------------------------
 
 # Meeting Minutes
