@@ -7,7 +7,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw, @liujed | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) [p4c#1947](https://github.com/p4lang/p4c/pull/1947) |
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
-| Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | @jafingerhut | [p4-spec#765](https://github.com/p4lang/p4-spec/issues/765) |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | Useful generics using some form of type constraints | | @jnfoster | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes) | @jnfoster, @jafingerhut, @mbudiu-vmw | [#718](https://github.com/p4lang/p4-spec/issues/718) |
@@ -26,6 +25,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | |
 | Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | |
+| [Documented in linked p4-spec issue] Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | @jafingerhut | [p4-spec#765](https://github.com/p4lang/p4-spec/issues/765) |
 | [Merged] Deprecated annotation | | @mbudiu-vmw | [#655](https://github.com/p4lang/p4-spec/pull/655) [p4c#942](https://github.com/p4lang/p4c/pull/942) |
 | [Merged] Empty tuples | [#282](https://github.com/p4lang/p4-spec/issues/282) | @mbudiu-vmw | [#705](https://github.com/p4lang/p4-spec/pull/705), [p4c#1617](https://github.com/p4lang/p4c/pull/1617) |
 | [Merged] Position of `default` in `switch` | [#692](https://github.com/p4lang/p4-spec/issues/692) | @mbudiu-vmw | [#704](https://github.com/p4lang/p4-spec/pull/704) [p4c#1600](https://github.com/p4lang/p4c/pull/1600) |
