@@ -17,7 +17,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Use parser, control, package as type parameter | [p4c#1604](https://github.com/p4lang/p4c/issues/1604) | @hanw | |
 | Documenting/standardizing the IR | | Chris Sommers | |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
-| Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | |
+| Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | N/A | https://github.com/p4lang/p4-spec/issues/765 |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
 | logging | | N/A | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
