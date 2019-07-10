@@ -16,7 +16,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
 | Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
-(https://github.com/p4lang/p4-spec/issues/765) |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
 | logging | | N/A | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
