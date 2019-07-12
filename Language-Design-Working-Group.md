@@ -3,20 +3,21 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
+| Semantics of directionless parameters | [p4c#1958]https://github.com/p4lang/p4c/issues/1958 | @mbudiu-vmw | |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | [p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
-| Useful generics using some form of type constraints | | @jnfoster | |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes) | @jnfoster, @jafingerhut, @mbudiu-vmw | [#718](https://github.com/p4lang/p4-spec/issues/718) |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw | [#771](https://github.com/p4lang/p4-spec/pull/771) |
 | Use parser, control, package as type parameter | [p4c#1604](https://github.com/p4lang/p4c/issues/1604) | @hanw | |
-| Documenting/standardizing the IR | | Chris Sommers | |
 | List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | |
+| Documenting/standardizing the IR | | Chris Sommers | |
+| Useful generics using some form of type constraints | | @jnfoster | |
 | Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
-| logging | | N/A | |
+| logging | | @mbudiu-vmw | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
 | Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | |
