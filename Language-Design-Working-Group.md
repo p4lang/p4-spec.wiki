@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-| Semantics of directionless parameters | [p4c#1958]https://github.com/p4lang/p4c/issues/1958 | @mbudiu-vmw | |
+| Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Structure overlays | | @mbudiu-vmw |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
