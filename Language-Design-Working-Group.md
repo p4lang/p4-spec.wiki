@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
-| Default initializers | | @mbudiu-vmw | |
+| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw | |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
