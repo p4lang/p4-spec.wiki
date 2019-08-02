@@ -4,6 +4,8 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Topic | References | Owner | PR |
 |-------|------------|---------|--|
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw | |
+| logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka | |
+| `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
@@ -19,7 +21,6 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | Serializable modifier on struct |  | @hanw | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | |
-| logging | | @mbudiu-vmw | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | |
 | Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | |
