@@ -7,7 +7,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 | logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka | |
 | `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | |
-| Implicit casts for enums with types | [774]((https://github.com/p4lang/p4-spec/issues/774) | @vgurevich | |
+| Implicit casts for enums with types | [774](https://github.com/p4lang/p4-spec/issues/774) | @vgurevich | |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
