@@ -75,8 +75,8 @@ Han Wang (Barefoot)
 
 # Structure Initializers
 
-* **Pull Request:*** https://github.com/p4lang/p4-spec/pull/717
-* **Pull Request:*** https://github.com/p4lang/p4-spec/pull/773
+* **Pull Request #1:** https://github.com/p4lang/p4-spec/pull/717
+* **Pull Request #2:** https://github.com/p4lang/p4-spec/pull/773
 
 * The first proposal allows initializing using struct literals.
 
