@@ -5,7 +5,7 @@ This is the list of topics under discussion considered for inclusion in P4-16 1.
 |-------|------------|---------|--|
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | |
 | logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka | |
-| `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | [775](https://github.com/p4lang/p4-spec/pull/775). [p4c#2017](https://github.com/p4lang/p4c/pull/2017) |
+| `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | [#775](https://github.com/p4lang/p4-spec/pull/775), [p4c#2017](https://github.com/p4lang/p4c/pull/2017) |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | |
 | Implicit casts for enums with types | [774](https://github.com/p4lang/p4-spec/issues/774) | @vgurevich | |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | [#717](https://github.com/p4lang/p4-spec/pull/717) | 
