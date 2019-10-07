@@ -5,7 +5,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|--------|----|
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich | 1.3.0 ||
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 ||
-| logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka |1.2.0 |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
 | Implicit casts for enums with types | [774](https://github.com/p4lang/p4-spec/issues/774) | @vgurevich | 1.2.0 | [p4c#2018](https://github.com/p4lang/p4c/pull/2018), [777](https://github.com/p4lang/p4-spec/pull/777) |
 | Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | 1.2.0 |[#717](https://github.com/p4lang/p4-spec/pull/717) | 
@@ -41,7 +40,9 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | [Merged] assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | 1.2.0 | [p4c#1859](https://github.com/p4lang/p4c/pull/1859) |
 | [Merged] Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw, @liujed | 1.2.0 | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) [p4c#1947](https://github.com/p4lang/p4c/pull/1947) |
 | [Merged] Refer to global actions | [#780](https://github.com/p4lang/p4-spec/issues/780) | @mbudiu-vmw | 1.2.0 | [#781](https://github.com/p4lang/p4-spec/pull/781) [p4c#2037](https://github.com/p4lang/p4c/issues/2037) |
-| [Merged] `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | 1.2.0 | [#775](https://github.com/p4lang/p4-spec/pull/775), [p4c#2017](https://github.com/p4lang/p4c/pull/2017) |--------------------------------------------------------
+| [Merged] `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | 1.2.0 | [#775](https://github.com/p4lang/p4-spec/pull/775), [p4c#2017](https://github.com/p4lang/p4c/pull/2017) 
+| [Merged] logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka |1.2.0 |
+|--------------------------------------------------------
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
