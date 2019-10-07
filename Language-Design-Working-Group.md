@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR |
 |-------|------------|-------|--------|----|
-| Refer to global actions | [#780](https://github.com/p4lang/p4-spec/issues/780) | @mbudiu-vmw | 1.2.0 | [#781](https://github.com/p4lang/p4-spec/pull/781) [p4c#2037](https://github.com/p4lang/p4c/issues/2037) |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich | 1.3.0 ||
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 ||
 | logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka |1.2.0 |
@@ -42,6 +41,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | [Merged] Intrinsic metadata from P4-14 to P4-16 | [p4c#1694](https://github.com/p4lang/p4c/issues/1694) | @mbudiu-vmw | 1.2.0| [p4c#1704](https://github.com/p4lang/p4c/pull/1704) |
 | [Merged] assert and assume | [p4c#1548](https://github.com/p4lang/p4c/issues/1548) | @jafingerhut, @enisah | 1.2.0 | [p4c#1859](https://github.com/p4lang/p4c/pull/1859) |
 | [Merged] Slices for signed integers | [#668](https://github.com/p4lang/p4-spec/issues/668) | @jafingerhut, @mbudiu-vmw, @liujed | 1.2.0 | [#701](https://github.com/p4lang/p4-spec/pull/701) [p4c#1619](https://github.com/p4lang/p4c/pull/1619) [p4c#1947](https://github.com/p4lang/p4c/pull/1947) |
+| [Merged] Refer to global actions | [#780](https://github.com/p4lang/p4-spec/issues/780) | @mbudiu-vmw | 1.2.0 | [#781](https://github.com/p4lang/p4-spec/pull/781) [p4c#2037](https://github.com/p4lang/p4c/issues/2037) |
 --------------------------------------------------------
 
 # Meeting Minutes
