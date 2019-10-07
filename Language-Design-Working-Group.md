@@ -3,8 +3,9 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR |
 |-------|------------|-------|--------|----|
-| Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich | 1.3.0|||
-| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.0 ||
+| Refer to global actions | [#780](https://github.com/p4lang/p4-spec/issues/780) | @mbudiu-vmw | 1.2.0 | [#781](https://github.com/p4lang/p4-spec/pull/781) [p4c#2037](https://github.com/p4lang/p4c/issues/2037) |
+| Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich | 1.3.0 ||
+| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 ||
 | logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka |1.2.0 |
 | `string` type | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @mbudiu-vmw | 1.2.0 | [#775](https://github.com/p4lang/p4-spec/pull/775), [p4c#2017](https://github.com/p4lang/p4c/pull/2017) |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
