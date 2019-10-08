@@ -6,7 +6,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich | 1.3.0 ||
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 ||
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
-| Implicit casts for enums with types | [774](https://github.com/p4lang/p4-spec/issues/774) | @vgurevich | 1.2.0 | [p4c#2018](https://github.com/p4lang/p4c/pull/2018), [777](https://github.com/p4lang/p4-spec/pull/777) | 
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.3.0 | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw || [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 | Structure overlays | | @mbudiu-vmw | 1.3.0 |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
@@ -42,6 +41,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | [Merged] logging | [p4c#2010](https://github.com/p4lang/p4c/pull/2010) | @lbanduka |1.2.0 ||
 | [Merged] table.apply().miss | [#761](https://github.com/p4lang/p4-spec/issues/761) | @vgurevich | 1.2.0 | [#778](https://github.com/p4lang/p4-spec/pull/778/) |
 | [Merged] Structure initializers with named fields | [p4c#1498](https://github.com/p4lang/p4c/pull/1498), [p4c#1951](https://github.com/p4lang/p4c/pull/1951) | @mbudiu-vmw | 1.2.0 |[#717](https://github.com/p4lang/p4-spec/pull/717) |
+| [Merged] Implicit casts for enums with types | [774](https://github.com/p4lang/p4-spec/issues/774) | @vgurevich | 1.2.0 | [p4c#2018](https://github.com/p4lang/p4c/pull/2018), [777](https://github.com/p4lang/p4-spec/pull/777) | 
 --------------------------------------------------------
 
 # Meeting Minutes
