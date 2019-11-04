@@ -15,7 +15,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes) | @jnfoster, @jafingerhut, @mbudiu-vmw |  | [#718](https://github.com/p4lang/p4-spec/issues/718) |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw || [#771](https://github.com/p4lang/p4-spec/pull/771) |
 | List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | | |
-| Documenting/standardizing the IR | | Chris Sommers | | |
+| Documenting/standardizing the IR | | @chrispsommers | | |
 | Useful generics using some form of type constraints | | @jnfoster | | |
 | Serializable modifier on struct |  | @hanw | | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
