@@ -24,8 +24,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | | |
 | Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | | |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | | |
-| Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | |
-| [Documented in linked p4-spec issue] Conditionals in actions | [p4c#644](https://github.com/p4lang/p4c/issues/644) | @jafingerhut | | [p4-spec#765](https://github.com/p4lang/p4-spec/issues/765) | 
+| Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | | 
 --------------------------------------------------------
 
 # Meeting Minutes
