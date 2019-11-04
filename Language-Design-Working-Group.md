@@ -5,6 +5,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|--------|----|
 | Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
+| Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | @gbrebner | | |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 ||
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.3.0 | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
@@ -21,7 +22,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | | |
-| Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | N/A | | |
 | Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | | |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | | |
 | Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | |
