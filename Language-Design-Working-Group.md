@@ -6,8 +6,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
 | Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | @gbrebner | | |
-| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 ||
-| Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
+| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038) |
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.3.0 | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
 | Structure overlays | | @mbudiu-vmw | 1.3.0 |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |[p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
@@ -24,6 +23,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | | |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | | |
 | Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | | 
+| Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
 | [wontfix] Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw || [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
 --------------------------------------------------------
 
