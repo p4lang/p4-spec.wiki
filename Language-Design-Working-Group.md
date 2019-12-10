@@ -3,7 +3,9 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR |
 |-------|------------|-------|--------|----|
-| Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | |
+| Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) |
+| New match kinds | [#794](https://github.com/p4lang/p4-spec/issues/794) [#795](https://github.com/p4lang/p4-spec/issues/795) | @stefanheule | | | |
+| Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
 | Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | @gbrebner | | |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038) |
@@ -12,7 +14,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |[p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes) | @jnfoster, @jafingerhut, @mbudiu-vmw |  | [#718](https://github.com/p4lang/p4-spec/issues/718) |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw || [#771](https://github.com/p4lang/p4-spec/pull/771) |
-| List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | | |
 | Documenting/standardizing the IR | | @chrispsommers | | |
 | Useful generics using some form of type constraints | | @jnfoster | | |
 | Serializable modifier on struct |  | @hanw | | [p4c#1722](https://github.com/p4lang/p4c/pull/1722) |
@@ -25,6 +26,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | | 
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | |
 | [wontfix] Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw || [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  |
+| List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | @mbudiu-vmw | | |
 --------------------------------------------------------
 
 # Meeting Minutes
