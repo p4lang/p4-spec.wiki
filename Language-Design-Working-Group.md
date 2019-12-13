@@ -8,7 +8,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | New match kinds | [#794](https://github.com/p4lang/p4-spec/issues/794) [#795](https://github.com/p4lang/p4-spec/issues/795) | @stefanheule | | | |
 | Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
-| Defining operations on varbits | [#264](https://github.com/p4lang/p4-spec/issues/264) | @gbrebner | | |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) |
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.3.0 | [#773](https://github.com/p4lang/p4-spec/pull/773) | 
 | Structure overlays | | @mbudiu-vmw | 1.3.0 |  [#656](https://github.com/p4lang/p4-spec/pull/656) |
