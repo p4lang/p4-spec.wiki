@@ -118,29 +118,6 @@
 
 ---
 
-# Overalys
-
-##
-
-
-* 
-
-##
-
-* https://github.com/p4lang/p4-spec/pull/
-
-## Status
-
-## Discussion
-
-* 
-
-## Action Item
-
-* 
-
----
-
 # Next Meeting
 
 * Mihai to discuss module system
