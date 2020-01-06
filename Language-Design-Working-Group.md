@@ -56,4 +56,4 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 - [September 16, 2019](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-September-16,-2019)
 - [November 4, 2019](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-November-4,-2019)
 - [December 16, 2019](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-December-16,-2019)
-- [January 6, 2019](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-January-6,-2019)
+- [January 6, 2020](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-January-6,-2019)
