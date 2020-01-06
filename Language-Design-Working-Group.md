@@ -4,7 +4,8 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Topic | References | Owner | Target | PR |
 |-------|------------|-------|--------|----|
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | |
-| Unifying lists and tuples | [#792](https://github.com/p4lang/p4-spec/issues/792) | @mbudiu-vmw | | |
+| Type unification of lists and tuples | [#792](https://github.com/p4lang/p4-spec/issues/792) | @mbudiu-vmw | | |
+| Empty statements and ifs in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | |
 | Opaque types | [#799](https://github.com/p4lang/p4-spec/issues/799) | @konne-google | | |
 | Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) |
 | New match kinds | [#794](https://github.com/p4lang/p4-spec/issues/794) [#795](https://github.com/p4lang/p4-spec/issues/795) | @stefanheule | | | |
