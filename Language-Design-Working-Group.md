@@ -6,7 +6,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Eliminate annotations on `const entries` | [p4c#2129](https://github.com/p4lang/p4c/pull/2129)  | @jnfoster | | [#803](https://github.com/p4lang/p4-spec/pull/803)
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | |
 | Type unification of lists and tuples | [#792](https://github.com/p4lang/p4-spec/issues/792) | @mbudiu-vmw | | |
-| Empty statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | 1.2.1 | [#804](https://github.com/p4lang/p4-spec/pull/804) |
+| Empty statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | 1.2.1 | [#804](https://github.com/p4lang/p4-spec/pull/804), [p4c#2131](https://github.com/p4lang/p4c/pull/2131) |
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | |
 | Opaque types | [#799](https://github.com/p4lang/p4-spec/issues/799) | @konne-google | | |
 | Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) |
