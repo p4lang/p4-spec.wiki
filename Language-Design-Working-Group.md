@@ -7,11 +7,10 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
 | Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
-| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | | |
-| Update grammar for `>>` | [p4c#2156](https://github.com/p4lang/p4c/issues/2156), [p4c#2161](https://github.com/p4lang/p4c/issues/2161) | @chrisdodd, @mbudiu-vmw | 1.2.1 | [p4c#2166](https://github.com/p4lang/p4c/pull/2166/files) | Implemented in p4c, needs spec update |
+| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | | |
+| Update grammar for `>>` | [p4c#2156](https://github.com/p4lang/p4c/issues/2156), [p4c#2161](https://github.com/p4lang/p4c/issues/2161) | @chrisdodd, @mbudiu-vmw |  | [p4c#2166](https://github.com/p4lang/p4c/pull/2166/files), [#809](https://github.com/p4lang/p4-spec/pull/809) |  |
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | | 
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | [808](https://github.com/p4lang/p4-spec/pull/808) | |
-| Opaque types | [#799](https://github.com/p4lang/p4-spec/issues/799) | @konne-google | | | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.3.0 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.3.0 | [#773](https://github.com/p4lang/p4-spec/pull/773) | |
