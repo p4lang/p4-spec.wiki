@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------|
+| Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
 | Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | | |
