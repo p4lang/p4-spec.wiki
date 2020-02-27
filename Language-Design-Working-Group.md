@@ -8,7 +8,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
-| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | | |
+| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
 | Update grammar for `>>` | [p4c#2156](https://github.com/p4lang/p4c/issues/2156), [p4c#2161](https://github.com/p4lang/p4c/issues/2161) | @chrisdodd, @mbudiu-vmw |  | [p4c#2166](https://github.com/p4lang/p4c/pull/2166/files), [#809](https://github.com/p4lang/p4-spec/pull/809) |  |
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | | 
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | [808](https://github.com/p4lang/p4-spec/pull/808) | |
