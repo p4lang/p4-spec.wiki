@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------|
+| InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
 | Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
 | Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
