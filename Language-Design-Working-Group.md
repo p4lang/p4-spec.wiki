@@ -7,7 +7,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
 | Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
 | Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
-| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | | | |
+| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | | 
