@@ -6,8 +6,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Pragmas | | @vgurevich | | | |
 | InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
-| Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
-| Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
@@ -35,6 +33,8 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | | |
 | Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | | 
 | List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | N/A | | |
+| Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
+| Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw || [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  | Will not fix |
 | Update grammar for `>>` | [p4c#2156](https://github.com/p4lang/p4c/issues/2156), [p4c#2161](https://github.com/p4lang/p4c/issues/2161) | @chrisdodd, @mbudiu-vmw | 1.2.1 | [p4c#2166](https://github.com/p4lang/p4c/pull/2166/files), [#809](https://github.com/p4lang/p4-spec/pull/809) | Merged |
 | Eliminate annotations on `const entries` | [p4c#2129](https://github.com/p4lang/p4c/pull/2129)  | @jnfoster | 1.2.1 | [#803](https://github.com/p4lang/p4-spec/pull/803) | Merged |
