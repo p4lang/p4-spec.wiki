@@ -7,6 +7,8 @@ A team of students at Cornell made some significant progress in early 2019 to ad
 + A [Google Docs presentation](https://docs.google.com/presentation/d/1kA3IhNOALJ0mgnWDIvbGw4xtveQ_ox8gstf8YppFe6g/edit?usp=sharing) they created explaining what they did, and what remains to be done.
 + A [Pull request for the p4lang/behavioral-model repository] with some notes on extending `simple_switch` to support other architectures, written by one of the Cornell team members, Derek So.
 
+To see examples of PSA architecture programs that compile, and can pass some packets through correctly, look in the p4lang/p4c repository's directory `testdata/p4_16_samples` for files who names match the pattern `psa*-bmv2.stf`, and the corresponding file names with `.stf` replaced with `.p4`.
+
 The following Github issues explain some of the simplest kinds of things that do not currently work, most with example P4 programs as attachments:
 
 + [p4c issue #1827](https://github.com/p4lang/p4c/issues/1827)
