@@ -1,3 +1,18 @@
+# PSA Implementation Notes and Status
+
+As of March, 2020, the open source compiler `p4c-bm2-psa` can compile some small P4 programs written using the PSA architecture, but there is still a significant amount of work to be done before most people would consider it ready for wide use.
+
+A team of students at Cornell made some significant progress in early 2019 to advancing the number of PSA programs that can compile, and the resulting compiled program run on the BMv2 `simple_switch` process.
+
++ A [Google Docs presentation](https://docs.google.com/presentation/d/1kA3IhNOALJ0mgnWDIvbGw4xtveQ_ox8gstf8YppFe6g/edit?usp=sharing) they created explaining what they did, and what remains to be done.
++ A [Pull request for the p4lang/behavioral-model repository] with some notes on extending `simple_switch` to support other architectures, written by one of the Cornell team members, Derek So.
+
+The following Github issues explain some of the simplest kinds of things that do not currently work, most with example P4 programs as attachments:
+
++ [p4c issue #1827](https://github.com/p4lang/p4c/issues/1827)
++ [p4c issue #1918](https://github.com/p4lang/p4c/issues/1918)
++ [p4c issue #1919](https://github.com/p4lang/p4c/issues/1919)
+
 # Meeting Minutes
 
 - [Jun 26, 2017](https://github.com/p4lang/p4-spec/wiki//PSA-meeting-minutes:-Jun-26,-2017)
