@@ -14,7 +14,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | [808](https://github.com/p4lang/p4-spec/pull/808) | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
-| Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) | |
+| Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | |
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |[p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes), [Questions](https://docs.google.com/document/d/1W1JnecoTCcgPjSObb7ZaCvPTubO5Vmbalain7NROSNo/edit?ts=5e517b94#) | @jnfoster, @jafingerhut, @mbudiu-vmw |  | [#718](https://github.com/p4lang/p4-spec/issues/718) [#798](https://github.com/p4lang/p4-spec/pull/798) |
