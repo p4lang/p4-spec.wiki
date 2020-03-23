@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------|
+| Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | mbudiu-vmw | | | |
 | Pragmas | | @vgurevich | | | |
 | InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
