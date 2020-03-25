@@ -3,9 +3,9 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------|
-| Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | mbudiu-vmw | | | |
+| Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [831](https://github.com/p4lang/p4-spec/issues/831) | Already implemented in p4c |
 | Pragmas | | @vgurevich | | | |
-| InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | |
+| InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | @mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
