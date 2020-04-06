@@ -10,7 +10,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
-| Clarify return/exit behavior | [#822](https://github.com/p4lang/p4-spec/issues/822) | @jafingerhut | | [#823](https://github.com/p4lang/p4-spec/pull/823) | |
+| Clarify return/exit behavior | [#822](https://github.com/p4lang/p4-spec/issues/822) | @jafingerhut | 1.2.1 | [#823](https://github.com/p4lang/p4-spec/pull/823) | |
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
