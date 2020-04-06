@@ -7,13 +7,13 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | `@noWarnUnused` | [p4c#2227](https://github.com/p4lang/p4c/pull/2277) | @chrisdodd | | | implemented |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [831](https://github.com/p4lang/p4-spec/issues/831) or an alternate approach [834](https://github.com/p4lang/p4-spec/issues/834) (pick at most one of those) | Already implemented in p4c |
 | InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | @mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | implemented in p4c |
-| `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | |
-| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
+| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | [#812]| `setValid(bool)` | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
-| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
+| [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
+(https://github.com/p4lang/p4-spec/pull/812) | |
 | Clarify return/exit behavior | [#822](https://github.com/p4lang/p4-spec/issues/822) | @jafingerhut | | [#823](https://github.com/p4lang/p4-spec/pull/823) | |
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | | 
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | [808](https://github.com/p4lang/p4-spec/pull/808) | |
