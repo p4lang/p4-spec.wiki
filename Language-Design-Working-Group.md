@@ -6,9 +6,11 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Structured annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) [p4c#2227](https://github.com/p4lang/p4c/pull/2227) | Implemented in p4c |
 | `@noWarnUnused` | [p4c#2227](https://github.com/p4lang/p4c/pull/2277) | @chrisdodd | | | implemented |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [831](https://github.com/p4lang/p4-spec/issues/831) or an alternate approach [834](https://github.com/p4lang/p4-spec/issues/834) (pick at most one of those) | Already implemented in p4c |
-| Pragmas | | @vgurevich | | | |
 | InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | @mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | implemented in p4c |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | |
+| Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | |
+| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
+| Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
@@ -16,9 +18,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | | 
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | [808](https://github.com/p4lang/p4-spec/pull/808) | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
-| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2038](https://github.com/p4lang/p4c/pull/2038), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
-| Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | |
-| Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
+| Pragmas | | @vgurevich | | | |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw | |[p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes), [Questions](https://docs.google.com/document/d/1W1JnecoTCcgPjSObb7ZaCvPTubO5Vmbalain7NROSNo/edit?ts=5e517b94#) | @jnfoster, @jafingerhut, @mbudiu-vmw |  | [#718](https://github.com/p4lang/p4-spec/issues/718) [#798](https://github.com/p4lang/p4-spec/pull/798) |
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw || [#771](https://github.com/p4lang/p4-spec/pull/771) |
