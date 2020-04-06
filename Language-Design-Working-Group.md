@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------|
-| Structured annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) [p4c#2227](https://github.com/p4lang/p4c/pull/2227) | Implemented in p4c |
+| Structured annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | 1.2.1 | [#796](https://github.com/p4lang/p4-spec/pull/796) [p4c#2227](https://github.com/p4lang/p4c/pull/2227) | Implemented in p4c |
 | `@noWarnUnused` | [p4c#2227](https://github.com/p4lang/p4c/pull/2277) | @chrisdodd | | | implemented |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [831](https://github.com/p4lang/p4-spec/issues/831) or an alternate approach [834](https://github.com/p4lang/p4-spec/issues/834) (pick at most one of those) | Already implemented in p4c |
 | InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | @mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | implemented in p4c |
