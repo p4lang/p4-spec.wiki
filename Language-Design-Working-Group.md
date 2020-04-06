@@ -5,7 +5,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|--------|----|--------|
 | `@noWarnUnused` | [p4c#2227](https://github.com/p4lang/p4c/pull/2277) | @chrisdodd | 1.2.1 | | implemented |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
-| Structure-valued expressions | Already implemented | @mbudiu-vmw | 03/2020 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | Implemented |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 03/2020 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
@@ -42,6 +41,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Structured annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | 1.2.1 | [#796](https://github.com/p4lang/p4-spec/pull/796) [p4c#2227](https://github.com/p4lang/p4c/pull/2227) | Merged |
 | InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | @mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | Merged |
 | Clarify return/exit behavior | [#822](https://github.com/p4lang/p4-spec/issues/822) | @jafingerhut | 1.2.1 | [#823](https://github.com/p4lang/p4-spec/pull/823) | Merged |
+| Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.2.1 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | Merged|
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
