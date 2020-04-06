@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------|
+| Structured annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) [p4c#2227](https://github.com/p4lang/p4c/pull/2227) | Implemented in p4c |
 | `@noWarnUnused` | [p4c#2227](https://github.com/p4lang/p4c/pull/2277) | @chrisdodd | | | implemented |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [831](https://github.com/p4lang/p4-spec/issues/831) or an alternate approach [834](https://github.com/p4lang/p4-spec/issues/834) (pick at most one of those) | Already implemented in p4c |
 | Pragmas | | @vgurevich | | | |
@@ -23,7 +24,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw || [#771](https://github.com/p4lang/p4-spec/pull/771) |
 | Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | | | Needs implementation in p4c |
 | Type unification of lists and tuples | [#792](https://github.com/p4lang/p4-spec/issues/792) | @mbudiu-vmw | | | Needs implementation in p4c |
-| Free form annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | | [#796](https://github.com/p4lang/p4-spec/pull/796) | Needs implementation in p4c |
 | New match kinds | [#794](https://github.com/p4lang/p4-spec/issues/794) [#795](https://github.com/p4lang/p4-spec/issues/795) | @stefanheule | | [p4c#2146](https://github.com/p4lang/p4c/pull/2146) | Needs implementation in bmv2 |
 | Semantics of directionless parameters | [p4c#1958](https://github.com/p4lang/p4c/issues/1958) | @mbudiu-vmw | | | Not supported in p4c; needs better error message |
 | Documenting/standardizing the IR | | @chrispsommers | | |
