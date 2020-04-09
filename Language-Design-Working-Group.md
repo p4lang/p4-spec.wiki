@@ -8,11 +8,11 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.1 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | [#812](https://github.com/p4lang/p4-spec/pull/812) | |
 | Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | 1.2.1 | | Needs implementation in p4c |
+| Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800), [#835](https://github.com/p4lang/p4-spec/issues/835) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | 1.2.1 | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | implemented | 
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | | | |
-| Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | | 
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | | [808](https://github.com/p4lang/p4-spec/pull/808) | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich |  ||
 | Pragmas | | @vgurevich | | | |
