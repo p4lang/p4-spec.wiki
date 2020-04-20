@@ -6,7 +6,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.1 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | 1.2.1 | [#841](https://github.com/p4lang/p4-spec/pull/841) | |
-| Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @chrissdodd @jafingerhut | 1.2.1 | [#802](https://github.com/p4lang/p4-spec/issues/802), [#835](https://github.com/p4lang/p4-spec/issues/835) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | implemented | 
+| Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
@@ -42,6 +42,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.2.1 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | Merged|
 | `@noWarn` | [p4c#2306](https://github.com/p4lang/p4c/pull/2306) | @chrisdodd, @mbudiu-vmw | 1.2.1 | [#839](https://github.com/p4lang/p4-spec/pull/839) | Merged |
 | Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | [#812](https://github.com/p4lang/p4-spec/pull/812) | Merged |
+| Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) | @chrissdodd @jafingerhut | 1.2.1 | [#802](https://github.com/p4lang/p4-spec/issues/802), [#835](https://github.com/p4lang/p4-spec/issues/835) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | Merged | 
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
