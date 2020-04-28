@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
+| Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | | | |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.1 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | |
 | Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
