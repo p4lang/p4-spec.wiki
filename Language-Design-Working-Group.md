@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
-| Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | | | |
+| Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | 1.2.1 | | |
 | Clarify initialization of direction out parameters | [846](https://github.com/p4lang/p4-spec/issues/846) | @jafingerhut | 1.2.1 | [848](https://github.com/p4lang/p4-spec/issues/848) |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
 | Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
