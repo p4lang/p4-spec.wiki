@@ -5,10 +5,10 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|--------|----|--------| 
 | Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | 1.2.1 | [850](https://github.com/p4lang/p4-spec/issues/850) | |
 | Side-effects in keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
-| Side-effects in select labels |  | @mbudiu-vmw | 1.2.1 |  |  |
+| Side-effects in select labels |  | @mbudiu-vmw | 1.2.1 | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
 | Side-effects in action arguments | | @mbudiu-vmw | 1.2.1 | | |
-| Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
-| Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
+| Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [802](https://github.com/p4lang/p4-spec/issues/802) | | 
+| Structure overlays | | @mbudiu-vmw | |  [656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
 | `setValid(bool)` | [742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | | | |
