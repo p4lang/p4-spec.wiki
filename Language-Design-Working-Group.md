@@ -4,7 +4,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
 | Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | 1.2.1 | | |
-| Clarify initialization of direction out parameters | [846](https://github.com/p4lang/p4-spec/issues/846) | @jafingerhut | 1.2.1 | [848](https://github.com/p4lang/p4-spec/issues/848) |
 | Side-effects in labels and keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
 | Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
@@ -45,6 +44,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) | @chrissdodd @jafingerhut | 1.2.1 | [#802](https://github.com/p4lang/p4-spec/issues/802), [#835](https://github.com/p4lang/p4-spec/issues/835) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | Merged | 
 | Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | 1.2.1 | [#841](https://github.com/p4lang/p4-spec/pull/841) [p4c#2018](https://github.com/p4lang/p4c/pull/2018) | Merged |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.1 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | Merged |
+| Clarify initialization of direction out parameters | [846](https://github.com/p4lang/p4-spec/issues/846) | @jafingerhut | 1.2.1 | [848](https://github.com/p4lang/p4-spec/issues/848) | Merged |
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
