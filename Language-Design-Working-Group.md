@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
-| Allow concatenation of signed values | [p4c#2334](https://github.com/p4lang/p4c/issues/2334) | @mbudiu-vmw | 1.2.1 | [853](https://github.com/p4lang/p4-spec/pull/853) | |
 | Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | 1.2.1 | [850](https://github.com/p4lang/p4-spec/issues/850) | |
 | Side-effects in keys | [830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
 | Side-effects in select labels |  | @mbudiu-vmw | 1.2.1 | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
@@ -48,6 +47,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | 1.2.1 | [#841](https://github.com/p4lang/p4-spec/pull/841) [p4c#2018](https://github.com/p4lang/p4c/pull/2018) | Merged |
 | Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.1 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | Merged |
 | Clarify initialization of direction out parameters | [846](https://github.com/p4lang/p4-spec/issues/846) | @jafingerhut | 1.2.1 | [848](https://github.com/p4lang/p4-spec/issues/848) | Merged |
+| Allow concatenation of signed values | [p4c#2334](https://github.com/p4lang/p4c/issues/2334) | @mbudiu-vmw | 1.2.1 | [853](https://github.com/p4lang/p4-spec/pull/853) | Merged |
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
