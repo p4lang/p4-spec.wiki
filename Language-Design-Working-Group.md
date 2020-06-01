@@ -4,7 +4,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
 | Comparison between bit and int values | [p4c#2392](https://github.com/p4lang/p4c/issues/2392) | @fruffy, @mbudiu-vmw | 1.2.1 | | |
-| Side-effects in keys | [#830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) |  |
 | Side-effects in select labels |  | @mbudiu-vmw | 1.2.1 | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
 | Side-effects in action arguments | | @mbudiu-vmw | 1.2.1 | [852](https://github.com/p4lang/p4-spec/pull/852) | |
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | 1.2.1? | [808](https://github.com/p4lang/p4-spec/pull/808), [p4c#2386](https://github.com/p4lang/p4c/pull/2386) | |
@@ -51,6 +50,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Clarify initialization of direction out parameters | [846](https://github.com/p4lang/p4-spec/issues/846) | @jafingerhut | 1.2.1 | [848](https://github.com/p4lang/p4-spec/issues/848) | Merged |
 | Allow concatenation of signed values | [p4c#2334](https://github.com/p4lang/p4c/issues/2334) | @mbudiu-vmw | 1.2.1 | [853](https://github.com/p4lang/p4-spec/pull/853) | Merged |
 | Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | 1.2.1 | [850](https://github.com/p4lang/p4-spec/issues/850) | Merged |
+| Side-effects in keys | [#830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) | Merged |
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
