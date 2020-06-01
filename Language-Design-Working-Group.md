@@ -4,6 +4,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
 | `optional` match kind | | @stefanheule | | |
+| Specify semantics of match kinds | | @jafingerhut, @vladimir | | |
 | Side-effects in select labels |  | @mbudiu-vmw |  | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
 | Side-effects in action arguments | | @mbudiu-vmw | | [852](https://github.com/p4lang/p4-spec/pull/852) | |
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw |  | [808](https://github.com/p4lang/p4-spec/pull/808), [p4c#2386](https://github.com/p4lang/p4c/pull/2386) | |
