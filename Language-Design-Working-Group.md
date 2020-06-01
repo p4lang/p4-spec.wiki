@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
-| Allow `int<>` and `typedefs` in enum | | | | |
 | `optional` match kind | | @stefanheule | | |
 | Specify semantics of match kinds | | @jafingerhut, @vladimir | | |
 | Side-effects in select labels |  | @mbudiu-vmw |  | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
