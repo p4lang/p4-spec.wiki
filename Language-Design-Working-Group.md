@@ -36,22 +36,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Padding fields | [683](https://github.com/p4lang/p4-spec/issues/683) | @jafingerhut | | |
 | Padding packets | [587](https://github.com/p4lang/p4-spec/issues/587) | @jafingerhut | | |
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw || [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  | Will not fix |
-| Update grammar for `>>` | [p4c#2156](https://github.com/p4lang/p4c/issues/2156), [p4c#2161](https://github.com/p4lang/p4c/issues/2161) | @chrisdodd, @mbudiu-vmw | 1.2.1 | [p4c#2166](https://github.com/p4lang/p4c/pull/2166/files), [#809](https://github.com/p4lang/p4-spec/pull/809) | Merged |
-| Eliminate annotations on `const entries` | [p4c#2129](https://github.com/p4lang/p4c/pull/2129)  | @jnfoster | 1.2.1 | [#803](https://github.com/p4lang/p4-spec/pull/803) | Merged |
-| Empty statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | 1.2.1 | [#804](https://github.com/p4lang/p4-spec/pull/804), [p4c#2131](https://github.com/p4lang/p4c/pull/2131) | Merged |
-| Structured annotations | [#789](https://github.com/p4lang/p4-spec/issues/789) | @chrispsommers | 1.2.1 | [#796](https://github.com/p4lang/p4-spec/pull/796) [p4c#2227](https://github.com/p4lang/p4c/pull/2227) | Merged |
-| InfInt shifts | [p4c#2206](https://github.com/p4lang/p4c/issues/2206) | @mbudiu-vmw | 1.2.1 | [#814](https://github.com/p4lang/p4-spec/pull/814) | Merged |
-| Clarify return/exit behavior | [#822](https://github.com/p4lang/p4-spec/issues/822) | @jafingerhut | 1.2.1 | [#823](https://github.com/p4lang/p4-spec/pull/823) | Merged |
-| Structure-valued expressions | Already implemented | @mbudiu-vmw | 1.2.1 | [#773](https://github.com/p4lang/p4-spec/pull/773) [p4c#2255](https://github.com/p4lang/p4c/pull/2255) | Merged|
-| `@noWarn` | [p4c#2306](https://github.com/p4lang/p4c/pull/2306) | @chrisdodd, @mbudiu-vmw | 1.2.1 | [#839](https://github.com/p4lang/p4-spec/pull/839) | Merged |
-| Out of range index | [805](https://github.com/p4lang/p4-spec/issues/805) | @jafingerhut | 1.2.1 | [#812](https://github.com/p4lang/p4-spec/pull/812) | Merged |
-| Pure function annotation | [p4c#2112](https://github.com/p4lang/p4c/pull/2112) [#800](https://github.com/p4lang/p4-spec/issues/800) | @chrissdodd @jafingerhut | 1.2.1 | [#802](https://github.com/p4lang/p4-spec/issues/802), [#835](https://github.com/p4lang/p4-spec/issues/835) [p4c#2121](https://github.com/p4lang/p4c/pull/2121) | Merged | 
-| Casts from/to enums | [#793](https://github.com/p4lang/p4-spec/issues/793) | @mbudiu-vmw | 1.2.1 | [#841](https://github.com/p4lang/p4-spec/pull/841) [p4c#2018](https://github.com/p4lang/p4c/pull/2018) | Merged |
-| Default initializers | [#773](https://github.com/p4lang/p4-spec/pull/773) | @mbudiu-vmw, @vgurevich | 1.2.1 | [p4c#2224](https://github.com/p4lang/p4c/pull/2224), [#797](https://github.com/p4lang/p4-spec/pull/797) | Merged |
-| Clarify initialization of direction out parameters | [846](https://github.com/p4lang/p4-spec/issues/846) | @jafingerhut | 1.2.1 | [848](https://github.com/p4lang/p4-spec/issues/848) | Merged |
-| Allow concatenation of signed values | [p4c#2334](https://github.com/p4lang/p4c/issues/2334) | @mbudiu-vmw | 1.2.1 | [853](https://github.com/p4lang/p4-spec/pull/853) | Merged |
-| Initial value of local header variables | [845](https://github.com/p4lang/p4-spec/issues/845) | @jafingerhut | 1.2.1 | [850](https://github.com/p4lang/p4-spec/issues/850) | Merged |
-| Side-effects in keys | [#830](https://github.com/p4lang/p4-spec/issues/830) | @mbudiu-vmw, @jafingerhut | 1.2.1 |  [834](https://github.com/p4lang/p4-spec/issues/834) | Merged |
 
 # Meeting Minutes
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
