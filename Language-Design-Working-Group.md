@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
+| Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | | |
 | `optional` match kind | | @stefanheule | | |
 | Specify semantics of match kinds | | @jafingerhut, @vladimir | | |
 | Side-effects in select labels |  | @mbudiu-vmw |  | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
