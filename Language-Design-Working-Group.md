@@ -4,8 +4,8 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
 | Table initializer syntax | [p4c#2456](https://github.com/p4lang/p4c/issues/2456) | | | | |
-| Tagged unions | | @jafingerhut | | |
-| Anonymous structs | | @vgurevich | | |
+| Tagged unions | | @jafingerhut, @jnfoster | | |
+| Anonymous structs | | @vgurevich, @jnfoster | | |
 | Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | @mbudiu-vmw, @jnfoster | | [877](https://github.com/p4lang/p4-spec/pull/877) [p4c#2451](https://github.com/p4lang/p4c/pull/2451) | |
 | Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | @mbudiu-vmw | |
 | `optional` match kind | | @stefanheule | | |
