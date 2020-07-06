@@ -4,6 +4,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
 | Table initializer syntax | [p4c#2456](https://github.com/p4lang/p4c/issues/2456) | | | | |
+| Controlling the way parsers are implemented | | @vgurevich | | |
 | Tagged unions | | @jafingerhut, @jnfoster | | |
 | Anonymous structs | | @vgurevich, @jnfoster | | |
 | Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | @mbudiu-vmw, @jnfoster | | [877](https://github.com/p4lang/p4-spec/pull/877) [p4c#2451](https://github.com/p4lang/p4c/pull/2451) | |
