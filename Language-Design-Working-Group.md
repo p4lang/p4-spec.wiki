@@ -5,7 +5,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|--------|----|--------| 
 | Table initializer syntax | [p4c#2456](https://github.com/p4lang/p4c/issues/2456) | | | | |
 | Anonymous structs | | @vgurevich | | |
-| Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | @mbudiu-vmw | | [877](https://github.com/p4lang/p4-spec/pull/877) [p4c#2451](https://github.com/p4lang/p4c/pull/2451) | |
+| Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | @mbudiu-vmw, @jnfoster | | [877](https://github.com/p4lang/p4-spec/pull/877) [p4c#2451](https://github.com/p4lang/p4c/pull/2451) | |
 | Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | @mbudiu-vmw | |
 | `optional` match kind | | @stefanheule | | |
 | Specify semantics of match kinds | | @jafingerhut, @vladimir | | |
@@ -14,7 +14,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw |  | [808](https://github.com/p4lang/p4-spec/pull/808), [p4c#2386](https://github.com/p4lang/p4c/pull/2386) | |
 | Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
 | Structure overlays | | @mbudiu-vmw | |  [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
-| Tuple field access | [#864](https://github.com/p4lang/p4-spec/issues/864) | @jnfoster | | | |
 | enum typeName | [p4c#2391](https://github.com/p4lang/p4c/issues/2391) | @hesingh | | | |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | |
 | Ordering of table properties | [#779](https://github.com/p4lang/p4-spec/issues/779) | | | | |
