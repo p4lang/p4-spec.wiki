@@ -5,7 +5,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|--------|----|--------| 
 | Table initializer syntax | [p4c#2456](https://github.com/p4lang/p4c/issues/2456) | | | | |
 | Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | mbudiu-vmw | | [877](https://github.com/p4lang/p4-spec/pull/877) | |
-| Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | | |
+| Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | @mbudiu-vmw | |
 | `optional` match kind | | @stefanheule | | |
 | Specify semantics of match kinds | | @jafingerhut, @vladimir | | |
 | Side-effects in select labels |  | @mbudiu-vmw |  | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
