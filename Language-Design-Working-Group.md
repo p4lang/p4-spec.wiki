@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | Target | PR | Status |
 |-------|------------|-------|--------|----|--------| 
+| Parse varbit values | | @mbudiu-vmw | [#883](https://github.com/p4lang/p4-spec/pull/883) | |
 | Table initializer syntax | [p4c#2456](https://github.com/p4lang/p4c/issues/2456) | | | | |
 | Controlling the way parsers are implemented; semantics of parser exceptions | [#880](https://github.com/p4lang/p4-spec/issues/880) | @vgurevich | | |
 | Tagged unions | | @jafingerhut, @jnfoster | | |
