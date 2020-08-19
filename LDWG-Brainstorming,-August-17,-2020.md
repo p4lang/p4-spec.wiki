@@ -5,7 +5,7 @@ A recording will be made available soon.
 
 This is a proposal to combine P4 with a declarative Datalog-based programming language for programming the control-plane.  The combined language would have a unified type system and allow two-way communication between the dataplane and the control-plane using tables.  The central operation of the control-plane is incremental view maintenance.  
 
-[Presentation slides](https://github.com/p4lang/p4-spec/wiki/files/p4plus.pdf).
+[Presentation slides](https://github.com/p4lang/p4-spec/wiki/files/p4plus-2020-08-17.pdf).
 
 # Constraints for P4Runtime APIs: Stefan Heule, Steffen Smolka, Konstantin Weitz (Google)
 
@@ -17,7 +17,7 @@ Currently the annotations are written as strings that contain P4-like expression
 This is a proposal using object-oriented techniques to allow parsers to be extended by "overriding" certain states and data structures.
 This would be a pure compile-time transformation (no dynamic dispatch needed). This has been tested in a prototype that does source-to-source translation.
 
-[Presentation slides](https://github.com/p4lang/p4-spec/wiki/files/hemant-p4-extensions.pdf)
+[Presentation slides](https://github.com/p4lang/p4-spec/wiki/files/hemant-2020-08-17.pdf)
 
 # Tagged unions: Andy Fingerhut (Barefoot)
 
