@@ -74,3 +74,4 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 - [February 3, 2020](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-February-3,-2020)
 - [March 2, 2020](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes,-March-2,-2020)
 - [June 20, 2020](https://github.com/p4lang/p4-spec/wiki/LDWG-Brainstorming,-June-22,-2020)
+- [August 17, 2020](https://github.com/p4lang/p4-spec/wiki/LDWG-Brainstorming,-August-17,-2020)
