@@ -11,6 +11,8 @@ This is a proposal to combine P4 with a declarative Datalog-based programming la
 
 This proposal uses annotations on table actions to constrain the kinds of actions that can be inserted at runtime.
 Currently the annotations are written as strings that contain P4-like expressions.
+
+[Presentation slides](https://github.com/p4lang/p4-constraints/blob/master/docs/2020-08-17_LDWG.pdf)
  
 # Extending P4 Parsers: Hemant Singh, Alex Bernstein (MNK Consulting) 
 
