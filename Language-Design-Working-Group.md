@@ -46,6 +46,11 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | Recirculate in P4-16 + v1model | [p4c#1669](https://github.com/p4lang/p4c/issues/1669), [slides](https://github.com/p4lang/p4c/files/2928911/recirculate.pdf) | @mbudiu-vmw | [p4c#1698](https://github.com/p4lang/p4c/pull/1698)  | Will not fix |
 
 # Meeting Minutes
+
+Starting in July 2020, minutes for LDWG meetings are kept in a Google Doc:
+- [https://docs.google.com/document/d/1XSgdXeG1UuF1FM_XAqxDrHeN4dHZWBnJPKVS6SnGNwM/](https://docs.google.com/document/d/1XSgdXeG1UuF1FM_XAqxDrHeN4dHZWBnJPKVS6SnGNwM/)
+
+Minutes for older LDWG meetings can be found here:
 - [Oct 23, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Oct-23,-2017)
 - [Nov 27, 2017](https://github.com/p4lang/p4-spec/wiki/LDWG-meeting-minutes:-Nov-27,-2017)
 - [Jan 22, 2018](https://github.com/p4lang/p4-spec/wiki/LDWG-Meeting-minutes:-January-22,-2018)
