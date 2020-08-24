@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | PR | Status |
 |-------|------------|-------|----|--------| 
+| A more general `switch` statement | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887) | |
 | Forbid aliased out arguments | | @mbudiu-vmw | | |
 | Unions for non-header objects | [discussion](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1IhC-J-ZZF2mfWcEyXRhlnpNqfAnDHuQ-0RO_dglxTgM%2Fedit%3Fusp%3Dsharing_eil%26invite%3DCLvO0bkF%26ts%3D5f0733f9&data=02%7C01%7Cmbudiu%40vmware.com%7C01f3705cb2334dbcf5c108d837db159b%7Cb39138ca3cee4b4aa4d6cd83d9dd62f0%7C0%7C0%7C637320761386508129&sdata=36gAa7UPi6LDBvr7pCJP%2BasB7uZJPpfPAUukk3xfPTw%3D&reserved=0) | @jafingerhut | | |
 | Type-based disambiguation | [#884](https://github.com/p4lang/p4-spec/issues/884) | @vgurevich | | | 
