@@ -1,5 +1,5 @@
 This was a session composed of 4 short presentations with ideas about future directions of the P4 language.
-A recording will be made available soon.
+A video recording is available at [https://vod.video.cornell.edu/media/P4+Language+Design+Working+Group+-+Brainstorming/1_l8z9d16x](https://vod.video.cornell.edu/media/P4+Language+Design+Working+Group+-+Brainstorming/1_l8z9d16x).
 
 # P4++, by Leonid Ryzhyk, Mihai Budiu, Ben Pfaff (VMware Research)
 
