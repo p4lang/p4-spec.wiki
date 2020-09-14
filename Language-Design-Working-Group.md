@@ -3,6 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | PR | Status |
 |-------|------------|-------|----|--------| 
+| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | |
 | A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | |
 | A more general `switch` statement | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887) | |
 | Should last `switch` case require having a body? | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887) | Probably best discussed as part of "A more general `switch` statement" |
@@ -22,7 +23,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | [808](https://github.com/p4lang/p4-spec/pull/808), [p4c#2386](https://github.com/p4lang/p4c/pull/2386) | |
 | Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
 | Structure overlays | | @mbudiu-vmw | [#656](https://github.com/p4lang/p4-spec/pull/656) | Needs implementation in p4c |
-| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | |
 | Ordering of table properties | [#779](https://github.com/p4lang/p4-spec/issues/779) | | | |
 | `setValid(bool)` | [#742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | | |
 | Naming consistency   |[#762](https://github.com/p4lang/p4-spec/issues/762) | @vgurevich | |
