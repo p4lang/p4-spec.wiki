@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | PR | Status |
 |-------|------------|-------|----|--------| 
-| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | Should be meaningful |
+| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut | | Should be meaningful |
 | A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | |
 | A more general `switch` statement | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887) | |
 | Should last `switch` case require having a body? | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887) | Probably best discussed as part of "A more general `switch` statement" |
