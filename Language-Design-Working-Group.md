@@ -3,7 +3,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | PR | Status |
 |-------|------------|-------|----|--------| 
-| Generic structures | [#892](https://github.com/p4lang/p4-spec/issues/892) | @mbudiu-vmw | | |
+| Generic structures | [#892](https://github.com/p4lang/p4-spec/issues/892) | @mbudiu-vmw | [p4c#2592](https://github.com/p4lang/p4c/pull/2592) | |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut, @mbudiu-vmw | | Should be meaningful |
 | A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | Vladimir will write 2 PRs on the spec |
 | A more general `switch` statement | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887), [p4c#2575](https://github.com/p4lang/p4c/pull/2575) | Try without 'case' |
