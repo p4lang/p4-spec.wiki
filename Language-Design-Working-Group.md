@@ -3,7 +3,6 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 
 | Topic | References | Owner | PR | Status |
 |-------|------------|-------|----|--------| 
-| Invoking controls in actions | [p4c#2597](https://github.com/p4lang/p4c/issues/2597) | | | 
 | Modifying tables in the dataplane | [#889](https://github.com/p4lang/p4-spec/issues/889) | @jafingerhut | | |
 | Generic structures | [#892](https://github.com/p4lang/p4-spec/issues/892) | @mbudiu-vmw | [p4c#2592](https://github.com/p4lang/p4c/pull/2592) | |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut, @mbudiu-vmw | | Should be meaningful |
