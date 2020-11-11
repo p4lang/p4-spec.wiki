@@ -5,7 +5,7 @@ This is the list of topics under discussion considered for inclusion in P4-16:
 |-------|------------|-------|----|--------| 
 | Modifying tables in the dataplane | [#889](https://github.com/p4lang/p4-spec/issues/889) | @jafingerhut | | |
 | Generic structures | [#892](https://github.com/p4lang/p4-spec/issues/892) | @mbudiu-vmw | [p4c#2592](https://github.com/p4lang/p4c/pull/2592) | Migrated to issue |
-| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut, @mbudiu-vmw | | Should be meaningful |
+| Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut, @mbudiu-vmw | | Migrated to issue |
 | A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | Vladimir will write 2 PRs on the spec |
 | A more general `switch` statement | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887), [p4c#2575](https://github.com/p4lang/p4c/pull/2575) | Migrated to issue |
 | Should last `switch` case require having a body? | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887)  | Probably best discussed as part of "A more general `switch` statement" |
