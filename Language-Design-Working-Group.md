@@ -3,7 +3,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 
 | Topic | References | Owner | PR | Status |
 |-------|------------|-------|----|--------| 
-| Modifying tables in the dataplane | [#889](https://github.com/p4lang/p4-spec/issues/889) | @jafingerhut | | |
+| Modifying tables in the dataplane | [#889](https://github.com/p4lang/p4-spec/issues/889) | @jafingerhut | | Migrated to issue |
 | Generic structures | [#892](https://github.com/p4lang/p4-spec/issues/892) | @mbudiu-vmw | [p4c#2592](https://github.com/p4lang/p4c/pull/2592) | Migrated to issue |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut, @mbudiu-vmw | | Migrated to issue |
 | A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | Vladimir will write 2 PRs on the spec |
@@ -30,7 +30,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Pragmas | | @vgurevich | | | |
 | Default values for type parameters | [p4c#1585](https://github.com/p4lang/p4c/issues/1585) | @hanw |[p4c#1637](https://github.com/p4lang/p4c/pull/1637) |
 | A module system to replace #include | [#628](https://github.com/p4lang/p4-spec/issues/628), [Notes](https://github.com/p4lang/p4-spec/wiki/Modules-Notes), [Questions](https://docs.google.com/document/d/1W1JnecoTCcgPjSObb7ZaCvPTubO5Vmbalain7NROSNo/edit?ts=5e517b94#) | @jnfoster, @jafingerhut, @mbudiu-vmw | [#718](https://github.com/p4lang/p4-spec/issues/718) [#798](https://github.com/p4lang/p4-spec/pull/798) |
-| Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw | [#771](https://github.com/p4lang/p4-spec/pull/771) |
+| Abstract methods in extern objects; these are already an experimental feature, with lots of subtle problems, including capturing the environment | [#561](https://github.com/p4lang/p4-spec/issues/561) [p4c#1175](https://github.com/p4lang/p4c/issues/1175) [p4c#1468](https://github.com/p4lang/p4c/pull/1468) [p4c#1284](https://github.com/p4lang/p4c/pull/1284) | @mbudiu-vmw | [#771](https://github.com/p4lang/p4-spec/pull/771) | Migrated to issue |
 | Type unification of lists and tuples | [#792](https://github.com/p4lang/p4-spec/issues/792) | @mbudiu-vmw | | Needs implementation in p4c |
 | New match kinds | [#794](https://github.com/p4lang/p4-spec/issues/794) [#795](https://github.com/p4lang/p4-spec/issues/795) | @stefanheule | [p4c#2146](https://github.com/p4lang/p4c/pull/2146) | Needs implementation in bmv2 |
 | Documenting/standardizing the IR | | @chrispsommers | | |
