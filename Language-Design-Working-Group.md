@@ -39,7 +39,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | | |
 | Writable “in” arguments | [#424](https://github.com/p4lang/p4-spec/issues/424) | N/A | | |
-| Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | N/A | | |
+| Header stack initializers | [#198](https://github.com/p4lang/p4-spec/issues/198) | @vgurevich | | Migrated to issue |
 | Named field lists | [#51](https://github.com/p4lang/p4-spec/issues/51) | N/A | | |
 | Some form of iterators | [#84](https://github.com/p4lang/p4-spec/issues/84) | N/A | | | 
 | List expressions as left values | [#752](https://github.com/p4lang/p4-spec/issues/752) | N/A | | |
