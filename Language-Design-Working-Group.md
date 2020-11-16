@@ -13,7 +13,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Type-based disambiguation | [#884](https://github.com/p4lang/p4-spec/issues/884) | @vgurevich | | Migrated to issue | 
 | Parse varbit values | | @mbudiu-vmw | [#883](https://github.com/p4lang/p4-spec/pull/883) | Migrated to issue |
 | Table initializer syntax | [p4c#2456](https://github.com/p4lang/p4c/issues/2456) | | | | 
-| Controlling the way parsers are implemented; semantics of parser exceptions | [#880](https://github.com/p4lang/p4-spec/issues/880) | @vgurevich | | |
+| Controlling the way parsers are implemented; semantics of parser exceptions | [#880](https://github.com/p4lang/p4-spec/issues/880) | @vgurevich | | Migrated to issue |
 | Anonymous structs | | @vgurevich, @jnfoster | | |
 | Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | @mbudiu-vmw, @jnfoster | [877](https://github.com/p4lang/p4-spec/pull/877) [p4c#2451](https://github.com/p4lang/p4c/pull/2451) | Migrated to issue |
 | Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | @mbudiu-vmw | |
