@@ -16,7 +16,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Controlling the way parsers are implemented; semantics of parser exceptions | [#880](https://github.com/p4lang/p4-spec/issues/880) | @vgurevich | | Migrated to issue |
 | Anonymous structs | | @vgurevich, @jnfoster | | |
 | Tuple fields | [864](https://github.com/p4lang/p4-spec/issues/864) | @mbudiu-vmw, @jnfoster | [877](https://github.com/p4lang/p4-spec/pull/877) [p4c#2451](https://github.com/p4lang/p4c/pull/2451) | Migrated to issue |
-| Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | @mbudiu-vmw | |
+| Casts to/from int | [p4c#2444](https://github.com/p4lang/p4c/issues/2444) | @mbudiu-vmw | | Migrated to issue |
 | `optional` match kind | | @stefanheule | | Migrated to issue |
 | Specify semantics of match kinds | | @jafingerhut, @vladimir | | |
 | Side-effects in select labels |  | @mbudiu-vmw | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
