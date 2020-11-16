@@ -22,7 +22,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Side-effects in select labels |  | @mbudiu-vmw | [851](https://github.com/p4lang/p4-spec/pull/851) |  |
 | Side-effects in action arguments | | @mbudiu-vmw | [852](https://github.com/p4lang/p4-spec/pull/852) | |
 | if statements in parsers | [p4c#2127](https://github.com/p4lang/p4c/issues/2127) | @mbudiu-vmw | [808](https://github.com/p4lang/p4-spec/pull/808), [p4c#2386](https://github.com/p4lang/p4c/pull/2386) | Migrated to issue |
-| Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | [#802](https://github.com/p4lang/p4-spec/issues/802) | | 
+| Additional function annotations | [detailed discussion](https://github.com/jafingerhut/p4-guide/tree/master/extern-annotations) | @jafingerhut | [#802](https://github.com/p4lang/p4-spec/issues/802) | Migrated to issue | 
 | Structure overlays | | @mbudiu-vmw | [#656](https://github.com/p4lang/p4-spec/pull/656) | Migrated to issue; Needs implementation in p4c |
 | Ordering of table properties | [#779](https://github.com/p4lang/p4-spec/issues/779) | | | |
 | `setValid(bool)` | [#742](https://github.com/p4lang/p4-spec/issues/742) | @hanw | | | |
