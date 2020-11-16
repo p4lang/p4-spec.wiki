@@ -6,7 +6,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Modifying tables in the dataplane | [#889](https://github.com/p4lang/p4-spec/issues/889) | @jafingerhut | | Migrated to issue |
 | Generic structures | [#892](https://github.com/p4lang/p4-spec/issues/892) | @mbudiu-vmw | [p4c#2592](https://github.com/p4lang/p4c/pull/2592) | Migrated to issue |
 | Ordering of annotations | [#715](https://github.com/p4lang/p4-spec/issues/715) | @jafingerhut, @mbudiu-vmw | | Migrated to issue |
-| A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | Vladimir will write 2 PRs on the spec |
+| A quick way to rename actions | [p4c#2501](https://github.com/p4lang/p4c/issues/2501) | @vgurevich | | Migrated to issue; Vladimir will write 2 PRs on the spec |
 | A more general `switch` statement | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887), [p4c#2575](https://github.com/p4lang/p4c/pull/2575) | Migrated to issue |
 | Should last `switch` case require having a body? | | @jafingerhut | [#887](https://github.com/p4lang/p4-spec/pull/887)  | Probably best discussed as part of "A more general `switch` statement" |
 | Unions for non-header objects | [discussion](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1IhC-J-ZZF2mfWcEyXRhlnpNqfAnDHuQ-0RO_dglxTgM%2Fedit%3Fusp%3Dsharing_eil%26invite%3DCLvO0bkF%26ts%3D5f0733f9&data=02%7C01%7Cmbudiu%40vmware.com%7C01f3705cb2334dbcf5c108d837db159b%7Cb39138ca3cee4b4aa4d6cd83d9dd62f0%7C0%7C0%7C637320761386508129&sdata=36gAa7UPi6LDBvr7pCJP%2BasB7uZJPpfPAUukk3xfPTw%3D&reserved=0) [#896](https://github.com/p4lang/p4-spec/issues/896) | @jafingerhut | | Migrated to issue |
