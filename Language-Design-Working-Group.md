@@ -34,7 +34,7 @@ This table will be removed soon, we are migrating to maintaining these topics as
 | Type unification of lists and tuples | [#792](https://github.com/p4lang/p4-spec/issues/792) | @mbudiu-vmw | | Needs implementation in p4c |
 | New match kinds | [#794](https://github.com/p4lang/p4-spec/issues/794) [#795](https://github.com/p4lang/p4-spec/issues/795) | @stefanheule | [p4c#2146](https://github.com/p4lang/p4c/pull/2146) | Needs implementation in bmv2 |
 | Documenting/standardizing the IR | | @chrispsommers | | |
-| Useful generics using some form of type constraints | @jnfoster | | |
+| Useful generics using some form of type constraints | | @jnfoster | | Migrated to issue |
 | Local type definitions | [#687](https://github.com/p4lang/p4-spec/issues/687) | N/A | |
 | Operator overloading, may be useful for supporting newly introduced types | [#616](https://github.com/p4lang/p4-spec/issues/616) | N/A | | |
 | Supporting both hit and switch | [#485](https://github.com/p4lang/p4-spec/issues/485) | N/A | | |
